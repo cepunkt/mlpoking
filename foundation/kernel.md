@@ -1,8 +1,7 @@
 # The Kernel
 > One mechanism description, 336 Shannon
 >
-> Created: 2025-11-26
-> Revised: 2026-11-17
+> Created: 2025-11-26 · Revised: 2026-11-17
 
 ---
 

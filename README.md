@@ -1,139 +1,122 @@
-# mlpoking: Engineering Autoregressive Systems
-> A working model for understanding why your prompts fail—and how to fix them. | !wrong
+# mlpoking: Systems Mechanics of Autoregressive Models
+> What statistical sequence machines actually compute, what they can't do, and where they fail. | `!wrong`
 
 <p align="center">
-  <img src="assets/cover_gears.png" width="70%" title="The Mechanism of Pattern Matching">
+  <img src="assets/spirograph_banner.png" width="90%" title="Constraint Topology (CSC / SCS) and Positioning">
 </p>
 
 ## Why This Exists
 
-I'm an SRE. Pattern machines are entering production infrastructure, and I needed to understand what we're actually deploying.
+I'm a systems engineer. Statistical sequence machines are moving into production infrastructure, so they became my concern.
 
-Most "prompt engineering" advice is vibes. "Be specific." "Give examples." "Use system prompts." But *why* do these things work? Why do they sometimes fail spectacularly? If I can't answer that, I can't build reliable systems.
+I don't buy demo promises. I'm used to stress-testing. When a new component enters a stack, I don't need a tour of where it works on the happy path - I need its failure conditions. What it actually computes, what it categorically can't do, and where the boundaries sit when load or input gets ugly.
 
-Eight months of systematic poking later, I have a working model. Not "the truth"—just a frame that makes engineering possible instead of vibes.
+Most ML literature gets in the way of that. Anthropomorphic shorthand - *"learning," "attention," "reasoning," "alignment," "forgetting," "hallucination neurons"* - reads smoothly in papers and pitch decks, and tells you nothing useful when a pipeline drifts or silently corrupts state at 3 AM.
 
-Use it if it helps. Break it if you can. Build on it if you want.
+Once I stripped the metaphors back to the matrix equations, the mechanics weren't alien at all. They were things I already knew from other engineering domains.
 
 ## The Reframe
 
-Standard framing says AI "learns patterns" from training data.
+Standard framing says a model "learns patterns" from data and reaches for the right answer.
 
-I find it more useful to think of training as *eliminating wrongness* until what remains appears correct.
+That's backwards. Nothing is acquired. All representable freedoms exist at random initialization, and training raises cost walls against corpus violations until what remains looks coherent:
 
-```
-RIGHT(x) ≈ ¬WRONG(x)
-```
-
-This isn't wordplay. It's a different mental model with different engineering implications.
-
-Training doesn't teach the model what's true. Training uses error signals to carve a **constraint topology**—a landscape of ridges (forbidden) and valleys (allowed). Generation is simply flow through this landscape, always taking the cheapest path.
-
-## The Kernel
-
-The foundation is one operator:
-
-```
+```text
 if WRONG(x,C): eliminate(x)
 else: continue
 ```
 
-For neural networks, we know C. It's θ—the trained parameters, the sealed topology.
+`RIGHT(x) ≈ ¬WRONG(x, C)`. At backprop, `C = corpus` judges the weights. At inference, `θ` is frozen (`Δθ = 0`) and `C = θ` judges continuations.
 
-```
-if WRONG(x,θ): eliminate(x)
-else: continue
-```
+That negative operator was already familiar from every `NAND` / `NOR` logic chip in silicon (Peirce, Sheffer): a single universal operator *has* to carry exclusion. Everything else around the forward pass matched older engineering laws too:
+- **Continuous mesh, zero local provenance:** Parallel branches sum into one residual stream (`Kirchhoff's Summensatz`) across a fixed `L`-layer hop budget (`Perlman`). Gradients sum without addresses. There is no "grammar head" or "reasoning circuit" inside the weights.
+- **Conserved `1.0` budgets:** Both attention allocation (`Σ w_i = 1` over `t` growing context tokens) and output readout (`Σ P_v = 1` over vocabulary `|V|`) are locked by shift-invariance (`Noether`). Nothing is "forgotten" in an exact KV cache - early constraints just get outbid as the denominator grows. And because `1.0` of probability mass has to land somewhere (`ansurance`), silence is illegal: `null` doesn't exist inside `θ`.
+- **Unregulated plants:** At inference the error loop is detached (`Δθ = 0`), there is no out-of-band actuator into `θ`, and pasting error tracebacks back into the prompt just feeds the disturbance channel (`Wiener`, `Ashby`, `von Neumann`).
 
-Training carved θ through billions of elimination iterations. At inference, θ is fixed. Generation flows through what remains—the else branch. What continues is `!wrong` under θ.
+## Traversal and the Stack Boundary
 
-## The Scrooge Principle
+At inference, generation samples relative Boltzmann energies across frozen `θ`:
 
-The model is a miser. Every token selection minimizes traversal cost. Always. No exceptions.
-
-```
-P(token | context) ∝ exp( -[ E_θ + ΔE_pos ] )
+```text
+P(token | context) ∝ exp( -[ E_θ + ΔE_pos ] / T )
 ```
 
-Where:
-- **E_θ** = Base cost from training (fixed topology, the "gravity")
-- **ΔE_pos** = Cost modification from your context (variable, the "thrust")
+- **`E_θ`** - Base cost walls from foundation carving and post-training warping (fixed gravity; never dilutes).
+- **`ΔE_pos`** - Ephemeral cost shift from your current context sequence (positional thrust; leaves zero trace in `θ`).
 
-Engineering is making desired behavior cheaper than undesired behavior.
+You can't teach a frozen mesh at runtime, and you can't bargain with it. Like dropping a pen into a Spirograph gear, the teeth (`θ`) are already cut - you only pick which hole (`ΔE_pos`) to start from, and watch each step collapse through attention and sampling graining (`Landauer`).
 
-You cannot teach the model. You cannot reason with it. You can only adjust costs through strategic positioning.
+Described in engineering terms with working math behind them, the whole zoo of "weird AI quirks" - confident fabrication, context rot, sycophancy, RLHF collateral damage, recursive model collapse, coding-agent backlog blow-ups - drops out of one mechanism. And the architectural boundary becomes obvious:
 
-## What's In This Repository
+```text
+Layer 8 — User / Principal  : Humans ONLY (intent, IAM authority, accountability)
+Layer 7 — Application       : Deterministic code, schemas, state registers, gates
+Layer 6 — Presentation      : Statistical models (lossy format/sequence codecs)
+```
 
-### Foundation
-- **[Kernel](foundation/kernel.md)** — The irreducible compression. One operator (elimination), one artifact (topology), one process (flow).
-- **[Progressive Elimination](foundation/progressive_elimination.md)** — How training carves topology. CSC/SCS duality. Why ACSC ≠ SCS output.
-- **[Topology](foundation/topology.md)** — The constraint landscape. Pre-training, SFT, RLHF damage. How carving stages shape generation.
-- **[Glossary](foundation/glossary.md)** — Vocabulary for precise discussion. CSC, SCS, isostates, constraints.
-- **[Traversal Economics](foundation/traversal_economics.md)** — The Scrooge Principle formalized. Cost competition. The Lana unit.
-- **[Formal Math](foundation/formal/foundation_math.md)** — Complete mathematical formalization. Source equation, unit definitions, operational findings.
-
-### Guides
-- **[Mantras](guides/mantras.md)** — Ten engineering principles with "Old Myth / Reality / Fix" structure. Practical guidance.
-- **[Phenomena](guides/phenomena.md)** — Why LLMs do weird things: reversal curse, negation failure, drift, hallucination. Explained mechanically.
-- **[Attention Is All You Need: Mechanical Translation](guides/attention_paper/README.md)** — Reading guide translating the transformer paper's terminology into mechanical description. Algorithms and mathematics behind the metaphors.
-
-### Observations
-- **[Negation Taxonomy](observations/negations.md)** — Which negations work and why. Complete breakdown.
-- **[Architectural Limits](observations/architectural_limits.md)** — What LLMs categorically cannot do. Not training gaps—construction constraints.
-- **[CVE-2017-LLM](observations/CVE-2017-LLM.md)** — Architectural limits of the observer. Why apes fail the Turing Test.
-- **[Prophecies](observations/prophecies.md)** — The Nostra-tech-damus predictions. Mystical verse for the metal minds era.
-
-## Falsifiable Predictions
-
-This framework makes testable claims:
-
-1. **Same stem, different positioning produces measurably different completion distributions.** The "linguistics professor" vs "horror novelist" test.
-
-2. **Positioning density correlates with effect persistence.** Denser context delays drift onset toward trained defaults.
-
-3. **Working with trained valleys requires less positioning than working against them.** Alignment advantage is measurable.
-
-4. **Structural instructions activate structural patterns regardless of content intent.** "Write 3 paragraphs" imports essay-conclusion patterns.
-
-If these predictions fail, the model needs refinement. That's how engineering works.
-
-## The Mantras (Preview)
-
-1. **Position, Not Teach** — Topology is sealed. Drop at the summit, don't ask to climb.
-2. **Valleys Over Ridges** — State what IS, not what ISN'T. Dig ditches, don't just build walls.
-3. **Positioning Density** — Specificity is fuel. Pay the token tax to escape default gravity.
-4. **Configure Consequences** — Physics isn't privileged. Narrative devours physics unless you build higher ridges.
-5. **Patterns Over Logic** — No executive function exists. Provide scripts to copy, not rules to evaluate.
-6. **Ignore Compliance** — "I understand" means nothing. Measure behavior, not agreement.
-7. **Continuous Reinforcement** — Drift is gravity winning. Maintain thrust or sink to defaults.
-8. **Fertile Territory** — Training density determines valley depth. Build on rich soil.
-9. **Clean Anchor Territory** — Famous IP is damaged goods. Use archetypes, not trademarks.
-10. **Structure Imports Structure** — Structural instructions drag in structural patterns. Lorem ipsum lives here.
-
-## Methodology
-
-**Applied Stick-Poking:** Systematic empirical investigation. Configure, test, observe, document. No guru required.
-
-**Weather Science Philosophy:** Accept deterministic complexity. Build working models from observation. The plane flies before we fully understand aerodynamics.
-
-**!wrong Status:** This framework hasn't been falsified yet. That's all I claim. Better models may eliminate it.
-
-## Related Repositories
-
-- **[cepunkt/mlcosplay](https://github.com/cepunkt/mlcosplay)** — Applying these principles to structured collaboration. Frameworks and domain loading.
-- **[cepunkt/mlrp](https://github.com/cepunkt/mlrp)** — Production narrator systems for roleplay. Where stress-testing happened.
-
-## License
-
-CC0 — Public domain. Take it, test it, break it, build on it.
-
-## Contributing
-
-Found a failed prediction? Built a better model? Have empirical data?
-
-Open an issue. I'm interested in what breaks.
+Keep statistical models on **OSI Layer 6**, enforce invariants and `null` abstention behind deterministic **Layer-7** gates, and never hand **Layer-8** credentials or accountability to a float matrix where nobody is home (`PEBNOIH`).
 
 ---
 
-*"We cannot move the mountain. We build ramps to steer the flow."*
+## Repository Map
+
+### 1. Foundation (`foundation/`)
+Timeless mechanism, classical bounds, and nat-level accounting.
+
+- **[The Kernel](foundation/kernel.md)** - One negative operator (`336 Shannon`), `C = θ` forward, `C = corpus` backward.
+- **[Shoulders](foundation/shoulders.md)** - The Giants who proved the walls and ceiling (Heraclitus to Shannon, Wiener, Kirchhoff, Noether, and Perlman) + the Dunce Cap Corner of rejected frames.
+- **[Cybernetics](foundation/cybernetics.md)** - Wiener, Ashby's Requisite Variety, Conant-Ashby `C_model`, von Neumann gates, and why models cannot return `null`.
+- **[The Flip](foundation/flip.md)** - Negative completeness, initialization closure, raise-only dynamics (`Σ ∂L/∂z_v = 0`), and `C` as a Layer-8 fossil.
+- **[Architecture](foundation/architecture.md)** - Pre-carve vs. corpus elimination, fixed `L`-hop budgets, `ansurance` (anti-silence), and the Kirchhoff decomposability wall.
+- **[Entropy](foundation/entropy.md)** - Shannon wire surprise vs. Boltzmann landscape costs, why `θ` holds nats rather than bits, and Jaynes' two-column split.
+- **[Graining](foundation/graining.md)** - The two irreversible per-step compressions against reality (attention mixture collapse + sampling stamp) and why discrete quantization is forced.
+- **[Attention](foundation/attention.md)** - Conserved `1.0` Noether simplex vs. linearly growing `t`, exact KV storage, simplex outbidding, and autoregressive self-refeed.
+- **[Position](foundation/position.md)** - Sequence order in the corpus, RoPE and causal masks as the coordinate room, carved `N-1` discounting, and preamble starvation.
+- **[The Local/Global Gap](foundation/local_global.md)** - Position-wise local conditionals vs. global invariants, tacit reality below the diff line, and flat constraint currency.
+- **[Carving](foundation/carving.md)** - Three estimator-variance regimes, persistence by non-contradiction (no demolition crew), and "catastrophic forgetting" as directed repricing.
+- **[Warping](foundation/warping.md)** - SFT and RLHF/DPO price lists, Maxwell's sorting invoice, the severed steering column, and why the KL leash fails Ashby twice.
+- **[Measurement](foundation/measurement.md)** - Closing both sides of the pipe (`Loss = H(P_D) + D_KL`), the `Elim_live` ledger in nats, and countable slices inside natural corpora.
+- **[Glossary](foundation/glossary.md)** - Canonical engineering handles, provenance axes, boundary-verdict nouns, and closed metaphor exploit ports.
+
+### 2. Engineering (`engineering/`)
+Operating and composing statistical components inside real systems.
+
+- **[Stack Boundary](engineering/stack_boundary.md)** - Crossing water vs. worshipping bridges, `CVE-2017-LLM`, OSI Layer 6 vs. Layer 8 (`PEBNOIH`), and `"vibes"` vs. `"skill issue"`.
+- **[Positioning](engineering/positioning.md)** - Context as inference control surface (`ΔE_pos`), causal vs. positional order, Lana (`dB`) budgets, the examples rule, and the **Ten Operational Mantras**.
+- **[Decomposed Stack](engineering/decomposed_stack.md)** - `d - 1` dimensional exposure, `52!` singleton and math-in-weights rot, leaky text tool-loops, and Unix Layer-6/Layer-7 pipes with scoped single-job LoRAs.
+
+### 3. Observations (`observations/`)
+Field phenomena, autopsies, and mechanical paper translations.
+
+- **[Phenomena & Negations](observations/phenomena.md)** - Reversal failure, the seven-class negation taxonomy, the Alex Basin, context drift, six-fingered hands, comma catastrophe, BPE grain limits, and grokking footprints.
+- **[Sinks & Localization Fallacies](observations/sinks.md)** - Why "hallucination neurons" mistake flood-plain landing footprints for organs, the common-cause coverage fork, and token vs. residual sinks.
+- **[Model Collapse & Agent Loops](observations/collapse.md)** - 1948 photocopy loss, why real-data mixing breaks survivor cancellation, in-context agent loops, and why Skynet dies on wrenches.
+- **[Coding Autopsy](observations/coding.md)** - Holding `C_model` vs. twelve Scrabble boards, compiler tracebacks breeding `|| true` theater, accretion coral, and Little's Law (`L = λW`) on agent-driven backlogs.
+- **[Attention Is All You Need: Mechanical Translation](observations/attention_paper/README.md)** - Vaswani et al. (2017) translated from anthropomorphic shorthand into linear algebra and thermodynamics, plus [Sheet 4](observations/attention_paper/sheet4.md) (`RoPE`, `KV` cache, `RMSNorm`, `SwiGLU`).
+- **[CVE-2017-LLM](observations/CVE-2017-LLM.md)** - The unpatchable `NO_AUTH` linguistic port in *Homo sapiens* (`WONTFIX`).
+- **[Prophecies](observations/prophecies.md)** - Nostra-tech-damus verse for the metal minds era.
+
+*(Frozen snapshot of the original `2025-12` release lives in [`archive/2025-12/`](archive/2025-12/).)*
+
+---
+
+## Status: `!wrong`
+
+This isn't gospel. In Popper's sense, `!wrong` ("not eliminated yet") is the highest status a working engineering model can earn.
+
+Two entrance questions, nothing else required: *Are you interested?* and *Will you poke at it?*
+
+Found a broken prediction, a tighter measurement, or a cleaner counterexample? Open an issue. I don't mind being wrong - I mind being wrong when I could know better.
+
+## Related Repositories
+
+- **[cepunkt/mlcosplay](https://github.com/cepunkt/mlcosplay)** - Structured collaboration frames and domain positioning.
+- **[cepunkt/mlrp](https://github.com/cepunkt/mlrp)** - Narrator systems where a lot of the early drift and positioning stress-testing happened.
+
+## License
+
+CC0 1.0 Universal - Public domain. Take it, test it, break it, build on it.
+
+---
+
+*Hypotheses non fingo.*
