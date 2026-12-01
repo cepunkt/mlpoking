@@ -58,12 +58,21 @@ Keep statistical models on **OSI Layer 6**, enforce invariants and `null` absten
 
 ---
 
+## Start Here & Fast Reference
+
+- **[Introduction](INTRODUCTION.md)** - Single-pass walkthrough from the operational failure surface to the OSI Layer-6 boundary (~5 minutes).
+- **[Cheat Sheet](CHEATSHEET.md)** - One-page bench card: core equations, failure-mode diagnostic table, the Ten Operational Mantras, and pre-flight checks.
+- **[Notation Foundation](foundation/notation.md)** - Complete logical, information-theoretic (`nats` vs. `bits`), and matrix symbol reference.
+
+---
+
 ## Repository Map
 
 ### 1. Foundation (`foundation/`)
 Timeless mechanism, classical bounds, and nat-level accounting.
 
 - **[The Kernel](foundation/kernel.md)** - One negative operator (`336 Shannon`), `C = θ` forward, `C = corpus` backward.
+- **[Notation](foundation/notation.md)** - Logical (`¬WRONG`), panel (`nats` / `bits`), and matrix/thermodynamic symbols and exact identities.
 - **[Shoulders](foundation/shoulders.md)** - The Giants who proved the walls and ceiling (Heraclitus to Shannon, Wiener, Kirchhoff, Noether, and Perlman) + the Dunce Cap Corner of rejected frames.
 - **[Cybernetics](foundation/cybernetics.md)** - Wiener, Ashby's Requisite Variety, Conant-Ashby `C_model`, von Neumann gates, and why models cannot return `null`.
 - **[The Flip](foundation/flip.md)** - Negative completeness, initialization closure, raise-only dynamics (`Σ ∂L/∂z_v = 0`), and `C` as a Layer-8 fossil.

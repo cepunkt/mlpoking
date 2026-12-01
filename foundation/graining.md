@@ -54,7 +54,7 @@ No freedom is removed from `θ` at inference; only the current walk's reach into
 
 Why not feed continuous probability vectors back as the next input instead of stamping out discrete tokens?
 1. **Exponential tree explosion (`|V|^n`):** Propagating uncollapsed relational branches across `n` steps requires tracking the `|V|^n` joint tree. Per-step graining trades exponential state tracking for linear-cost Monte Carlo path commitment.
-2. **Restoration floor against continuous drift (von Neumann / Lyapunov):** Feeding continuous un-quantized vectors back through nonlinear layers without a discrete restoration grid compounds floating-point and trajectory perturbations exponentially (`e^(λt)`, Lyapunov), with `t_horizon ≈ (1/λ) ln(Δ_0 / Δ_tol)`. Quantizing back onto discrete embedding rows acts as a per-step state restoration floor and makes prefix KV caching exact and memoizable.
+2. **Restoration floor against continuous drift (von Neumann / Lyapunov):** Feeding continuous un-quantized vectors back through nonlinear layers without a discrete restoration grid compounds floating-point and trajectory perturbations exponentially (`e^(λt)`, Lyapunov), with `t_horizon ≈ (1/λ) ln(Δ_tol / Δ_0)`. Quantizing back onto discrete embedding rows acts as a per-step state restoration floor and makes prefix KV caching exact and memoizable.
 
 Per-step graining is not an implementation accident; it is the quantization boundary that makes linear-cost sequence traversal physically runnable.
 

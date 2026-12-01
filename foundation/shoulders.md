@@ -1,7 +1,7 @@
 # Shoulders — The Giants Who Described the Walls and Ceiling
 > The room we stand in: Giants on the walls and ceiling, the Kernel on the floor, and the Dunce Cap Corner of rejected frames
 >
-> Created: 2026-10-14 · Revised: 2026-11-29
+> Created: 2026-10-14 · Revised: 2026-11-30
 
 ---
 
@@ -47,7 +47,7 @@ FLOOR (The Operator):
 13. **Charles Sanders Peirce (1880) & Henry M. Sheffer (1913) — Single-Operator Completeness:** Proved that no purely positive logical operator (`AND`, `OR`) is universally complete alone; single-operator universality holds **if and only if** the operator carries negation/exclusion (`NOR` / `NAND`). Logical proof of why the one-operator kernel must be negative.
 14. **Albert Michelson & Edward Morley (1887) — The Precision Null:** Built an instrument whose error budget outranked the deepest valley in 19th-century physics (the aether) and let the null stand—proving that falsifiability requires a physical gauge (see [Measurement](measurement.md)).
 15. **Henri Poincaré (1890) — Sensitivity to Initial Conditions (Chaos):** Discovered qualitative trajectory divergence in the three-body problem: deterministic equations still forfeit long-range foresight when small state perturbations split trajectories, and mathematical existence of a series solution (Sundman, 1912) is a different currency from operational usefulness.
-16. **Aleksandr Lyapunov (1892/1897) — Error Growth Rate & Stability Certificates:** Quantified exponential trajectory separation (`e^(λt)`), locking the predictability horizon (`t_horizon ≈ (1/λ) ln(Δ_0 / Δ_tol)`—finer initial graining buys only *logarithmic* horizon against *exponential* drift), and forged the stability-function method (`1892`) on which Wiener's regulator proofs stand.
+16. **Aleksandr Lyapunov (1892/1897) — Error Growth Rate & Stability Certificates:** Quantified exponential trajectory separation (`e^(λt)`), locking the predictability horizon (`t_horizon ≈ (1/λ) ln(Δ_tol / Δ_0)`—finer initial graining buys only *logarithmic* horizon against *exponential* drift), and forged the stability-function method (`1892`) on which Wiener's regulator proofs stand.
 17. **Heinrich Hertz (1894) — *Prinzipien der Mechanik*:** Eliminated mystic "forces" from mechanics completely; systems move along straightest paths (geodesics) left open by geometric constraints (`C`).
 18. **Max Planck (1900) — The Native Grain & The Funeral Law:** Discrete quantum floors prevent tail divergence (contrasted with arbitrary BPE token grids), and the sociological update law: entrenched frames die by generational replacement, not persuasion.
 19. **Albert Einstein (1905/1915) — Reframe Over Patching & One-Locality:** Replaced eighteen years of ad-hoc aether patches with two consistency postulates, proving that global structure emerges from local frame-invariant resolution without a privileged global observer.
