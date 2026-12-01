@@ -1,7 +1,7 @@
 # Sheet 3 — The Causal Masking Matrix
 > Enforcing the one-dimensional arrow of sequence continuation via `-∞` arithmetic
 >
-> Created: 2025-02-02 · Revised: 2026-11-29
+> Created: 2026-02-02 · Revised: 2026-11-29
 
 ---
 
@@ -28,7 +28,7 @@ Position:    0    1    2    3
 Because `lim_{z → -∞} exp(z) = 0` (implemented in float hardware via large negative constants such as `-1e9` or float `-inf` prior to max-shifted `exp`), masked entries contribute **exact zero** to both the numerator and the partition denominator of the attention simplex:
 
 ```text
-w_{t, j} = 0    for all j > t,        Σ_{j=1}^t w_{t, j} = 1.0
+w_{t, j} = 0    for all j > t,        Σ_{j=0}^t w_{t, j} = 1.0
 ```
 
 Zero weight yields `0.0 × V_j = 0` in the forward mixture and zero gradient path from future tokens into past representations.

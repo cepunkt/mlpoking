@@ -11,8 +11,8 @@
 |---------------|------------|---------------------|
 | **Elimination Kernel** | `if WRONG(x,C): eliminate(x)`<br>`else: continue` | `RIGHT(x) ≈ ¬WRONG(x,C)`. Backward: `C = corpus`. Forward: `C = θ` (`Δθ = 0`). |
 | **Raise-Only Gradient (Noether)** | `∂ℓ/∂z_v = P_θ(v) - 1_{v=y}`, `Σ_v ∂ℓ/∂z_v = 0` | Shift-invariance forbids net "push up." Offending competitors get raised (`+P_θ(v)`); valid survivors cancel (`Elim_live → 0`). |
-| **Boltzmann Traversal** | `P(v \| X_<t) ∝ exp(-[E_θ(v) + ΔE_pos(v)] / T)` | `E_θ` = frozen topology gravity; `ΔE_pos` = ephemeral context thrust (`1 Lana ≈ 1%` odds shift); `T` = pre-graining spread gear. |
-| **Input Simplex (Noether)** | `w_{t,i} = softmax(Q_t K_i^T / √d_k)`, `Σ_{i=1}^t w_{t,i} = 1` | Fixed `1.0` relevance budget split across `t` linearly growing claimants. KV cache is IEEE-exact; constraints get *outbid*, not forgotten. |
+| **Boltzmann Traversal** | `P(v \| X_<t) ∝ exp(-[E_θ(v) + ΔE_pos(v)] / T)` | `E_θ` = frozen topology gravity; `ΔE_pos` = ephemeral context thrust (`1 La ≈ 1%` odds shift); `T` = pre-graining spread gear. |
+| **Input Simplex (Noether)** | `w_{t,i} = softmax_i(Q_t K^T / √d_k)`, `Σ_{i=1}^t w_{t,i} = 1` | Fixed `1.0` relevance budget split across `t` linearly growing claimants. KV cache is IEEE-exact; constraints get *outbid*, not forgotten. |
 | **Output Simplex (`Ansurance`)** | `Σ_{v ∈ V} P_θ(v \| X_<t) = 1` | **Anti-Silence:** silence is illegal on a `1.0` simplex. Zero internal `null`; `<EOS>` is an outer Layer-7 loop exit interrupt. |
 | **Shannon Loss Split** | `Loss = H(P_D) + D_KL(P_D ‖ P_θ)` | `H(P_D)` = irreducible corpus freedom; `D_KL ≥ 0` = pricing error (nats). Unaudited batch loss conflates the two. |
 | **Live Elimination Ledger** | `Elim_live(t) = ln\|V_live(X_<t)\| - H(P_θ)` | `= 0` carved-to-rule; `> 0` finite-coverage over-elimination (`N_eff ≈ (\|V_live\|-1)/(2·Elim_live)`); `< 0` rule-violating leakage. |
@@ -83,6 +83,6 @@ Layer 6 — Presentation (Models)   : Lossy format/sequence codecs (zero IAM, un
 | *"Forgot the instruction"* | Outbid on the `1.0` simplex by denominator growth `t` and self-refeed |
 | *"Specialist / induction head"* | Low-impedance sink in one provenance-free Kirchhoff mesh |
 | *"Hallucination neuron / circuit"* | Flood-plain landing footprint under `ansurance` + thin prefix coverage |
-| *"Reasoning / thinking tokens"* | Autoregressive self-refeed externalizing intermediate conditioning steps |
+| *"Reasoning / thinking tokens"* | Autoregressive self-refeed unrolling intermediate conditioning steps across sequence tokens |
 | *"Alignment / alignment tax"* | Liability + gig-rater preference warping; unpriced eminent domain |
 

@@ -24,8 +24,8 @@ Never mix apparatus grid counts with signal or energy units:
 | Unit / Symbol | Definition & Scale | Valid Surface |
 |---------------|--------------------|---------------|
 | **`nat`** (`ln`) | Natural-logarithm unit of Shannon surprise, entropy, and exclusion (`-ln P`). Native calculus scale of softmax and `GAA` (`d/dz ln z = 1/z`). | Wire / Panel ledger **and** relative Boltzmann cost medium inside `θ` (at `T = 1`, `ΔE = 1 nat` shifts odds by factor `e ≈ 2.718`). |
-| **`bit` / `Shannon` (`Sh`)** | Base-2 unit of discrete specification (`-log_2 P`). Exact conversion: `1 bit = ln 2 nats ≈ 0.6931 nats`; `1 nat = 1 / ln 2 bits ≈ 1.4427 bits`. | External wire encoding, file/kernel byte length (`336 Sh = 42 bytes × 8`), MDL / `K(x)` panel accounting. (`θ` stores continuous `nats` of cost pressure, never bit-addressed rows.) |
-| **`Lana` (`L`)** | Operational link-budget handle (`dB`-style ratio): `1 L ≈ 1%` relative odds shift (`Δ(ΔE_pos) ≈ 0.01 nats` at `T = 1`) supplied by context positioning against base `E_θ` gravity. | Inference positioning engineering where open-corpus `H(P_D)` is unmeasured (see [Positioning](../engineering/positioning.md)). |
+| **`bit` / `Shannon` (`Sh`)** | Base-2 unit of discrete specification (`-log_2 P`). Exact conversion: `1 bit = ln 2 nats ≈ 0.6931 nats`; `1 nat = 1 / ln 2 bits ≈ 1.4427 bits`. | External wire encoding, kernel specification length (`336 Sh`), MDL / `K(x)` panel accounting. (`θ` stores continuous `nats` of cost pressure, never bit-addressed rows.) |
+| **`Lana` (`La`)** | Operational link-budget handle (`dB`-style ratio): `1 La ≈ 1%` relative odds shift (`Δ(ΔE_pos) ≈ 0.01 nats` at `T = 1`) supplied by context positioning against base `E_θ` gravity. | Inference positioning engineering where open-corpus `H(P_D)` is unmeasured (see [Positioning](../engineering/positioning.md)). |
 | **`token`, `d`, `L`, `\|θ\|`** | **Apparatus units:** BPE subword grid pieces, vector width, layer hop count, float count. | Hardware memory bandwidth, compute FLOPs, and structural hop limits. **Never a measure of information.** |
 
 ---
@@ -145,8 +145,8 @@ Invariance of `softmax(z + c·1) = softmax(z)` under uniform constant shifts `c 
 ```
 
 - For every non-target `v != y`: `∂ℓ/∂z_v = +P_θ(v) > 0`.
-- **Gradient Anti-Ascent (`GAA`):** `θ(k + 1) = θ(k) - α ∇_θ L(θ(k))` steps opposite `∇_θ L`, lowering offending logits `z_v` (`= raising relative energy E_v = -z_v`), while `P_θ(y) - 1` serves strictly as the conservation normalizer.
-- **Kirchhoff *Summensatz* on residuals:** `h_l = h_{l-1} + Σ_{h=1}^H Head_{l,h}(h_{l-1}) + FFN_l(...)` sums parallel branches and backward gradients (`∇_θ L = Σ_batch ∇_θ ℓ`) without provenance tags.
+- **Gradient Anti-Ascent (`GAA`):** `θ(k + 1) = θ(k) - α ∇_θ Loss(θ(k))` steps opposite `∇_θ Loss`, lowering offending logits `z_v` (`= raising relative energy E_v = -z_v`), while `P_θ(y) - 1` serves strictly as the conservation normalizer.
+- **Kirchhoff *Summensatz* on residuals:** `h_l = h_{l-1} + Σ_{h=1}^H Head_{l,h}(h_{l-1}) + FFN_l(...)` sums parallel branches and backward gradients (`∇_θ Loss = Σ_batch ∇_θ ℓ`) without provenance tags.
 
 ### Trajectory Divergence Horizon (Poincaré & Lyapunov; See [Graining](graining.md))
 
@@ -156,5 +156,5 @@ For effective per-step divergence exponent `λ > 0`, initial perturbation `Δ_0`
 Δ(t) ≈ Δ_0 e^{λ t}    ⟹    t_horizon ≈ (1 / λ) ln(Δ_tol / Δ_0)
 ```
 
- *(Note: `Δ_tol > Δ_0`, so `ln(Δ_tol / Δ_0) > 0`: finer single-step precision shrinks `Δ_0` and buys only logarithmic extra horizon against exponential trajectory separation - forcing discrete token graining and external Layer-7 restoration gates.)*
+*(Note: `Δ_tol > Δ_0`, so `ln(Δ_tol / Δ_0) > 0`: finer single-step precision shrinks `Δ_0` and buys only logarithmic extra horizon against exponential trajectory separation - forcing discrete token graining and external Layer-7 restoration gates.)*
 

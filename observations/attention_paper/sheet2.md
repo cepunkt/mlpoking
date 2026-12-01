@@ -1,7 +1,7 @@
 # Sheet 2 — Carving and Traversal Mathematics
 > Shannon cross-entropy decomposition, raise-only logit gradients, variance scaling, Adam, and regularization
 >
-> Created: 2025-02-02 · Revised: 2026-11-29
+> Created: 2026-02-02 · Revised: 2026-11-29
 
 ---
 

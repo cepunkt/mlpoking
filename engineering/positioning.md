@@ -55,19 +55,19 @@ Concrete artifacts—exact file paths, schemas, measured numbers, and live code 
 
 ---
 
-## Positioning Density and the Lana Unit (`L`)
+## Positioning Density and the Lana Unit (`La`)
 
 **Positioning density** is consistent, non-competing `Q·K` pressure aligned with a single target basin:
 - Repeating exact, unambiguous mechanism vocabulary (`carve`, `warp`, `simplex`, `graining`, `Elim_live`) stacks carrier share on the conserved `1.0` simplex.
 - **Verbosity is negative density:** Decorative prose and mixed metaphors inject competing `K_j` factors into the partition denominator, diluting constraint carriers and paying token rent against yourself.
 
-### The Lana Unit (`L`) — A Decibel Link-Budget Handle
+### The Lana Unit (`La`) — A Decibel Link-Budget Handle
 
-Because open-corpus source entropy `H(P_D)` is unmeasured and `E_θ + ΔE_pos` folds nonlinearly across layers, positioning strength cannot be read on an absolute Joule meter. **Lanas (`L`) operate like decibels (`dB`)**—a relative ratio comparing **positional thrust (`ΔE_pos`) against base topology gravity (`E_θ`)**:
+Because open-corpus source entropy `H(P_D)` is unmeasured and `E_θ + ΔE_pos` folds nonlinearly across layers, positioning strength cannot be read on an absolute Joule meter. **Lanas (`La`) operate like decibels (`dB`)**—a relative ratio comparing **positional thrust (`ΔE_pos`) against base topology gravity (`E_θ`)**:
 
 ```text
-1 Lana (L) ≈ 1% relative shift in continuation odds against base E_θ gravity
-             (dB-style operational ratio: positional thrust vs. θ pull)
+1 Lana (La) ≈ 1% relative shift in continuation odds against base E_θ gravity
+              (dB-style operational ratio: positional thrust vs. θ pull)
 ```
 
 You do not need absolute wattage to diagnose a link budget that is `10 dB` short of clearing the noise floor. Renaming a local variable is low-Lana; overriding a deep RLHF compliance ridge or corporate presentation template is high-Lana. *"Not enough Lanas"* diagnoses that `ΔE_pos` lost the cost ratio against `E_θ` or denominator clutter.

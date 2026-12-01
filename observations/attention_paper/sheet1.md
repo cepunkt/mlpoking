@@ -1,7 +1,7 @@
 # Sheet 1 — Architecture and Matrix Operations
 > Mechanical translation of Vaswani et al. (2017) architectural components
 >
-> Created: 2025-02-02 · Revised: 2026-11-29
+> Created: 2026-02-02 · Revised: 2026-11-29
 
 ---
 

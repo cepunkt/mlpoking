@@ -72,8 +72,8 @@ Quantization boundaries where many-to-one collapse erases reality contact across
 ### Attention Simplex and Autoregressive Self-Refeed
 Conserved unit relevance budget (`Σ_{i=1}^t w_i = 1`, Noether) split across `t` linearly growing denominator claimants. Because KV caches hold prior vectors to floating-point precision, constraints are outbid rather than erased—and model-generated tokens refed at `N-1` inject `θ`-native self-similarity that progressively captures simplex share toward cheap `θ` defaults.
 
-### Lana Unit (`L`)
-Decibel-style (`dB`) operational ratio comparing **positional thrust (`ΔE_pos`) against base topology gravity (`E_θ`)** (`1 L ≈ 1%` relative odds shift against `E_θ`), used where open-corpus `H(P_D)` is unmeasured.
+### Lana Unit (`La`)
+Decibel-style (`dB`) operational ratio comparing **positional thrust (`ΔE_pos`) against base topology gravity (`E_θ`)** (`1 La ≈ 1%` relative odds shift against `E_θ`), used where open-corpus `H(P_D)` is unmeasured.
 
 ---
 

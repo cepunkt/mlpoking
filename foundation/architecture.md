@@ -55,7 +55,7 @@ Autoregression converts *"represent the exponential joint distribution"* into *"
 ### Fixed Depth (`L`) as Compositional Hop Budget
 
 Just as network protocols bound traversal via hop counts (Perlman), sequence architectures enforce **fixed computational hop budgets**:
-- **Autoregressive transformers (`L` layers):** Every token receives an identical `L`-hop compositional budget before projection onto `|V|`. Relations requiring more sequential composition than `L` layers resolve in one forward pass must either be externalized into intermediate sequence tokens or fail onto coarser survivor valleys. During backward carving, error transport runs across that same `L`-hop budget.
+- **Autoregressive transformers (`L` layers):** Every token receives an identical `L`-hop compositional budget before projection onto `|V|`. Relations requiring more sequential composition than `L` layers resolve in one forward pass must either unroll across intermediate sequence tokens or fail onto coarser survivor valleys. During backward carving, error transport runs across that same `L`-hop budget.
 - **Diffusion models (`S` denoising steps):** Step count acts as a pre-paid iterative elimination schedule—many steps afford gradual trajectory correction, whereas step-distilled / consistency models compress total elimination into a decisive few-hop jump.
 
 ---

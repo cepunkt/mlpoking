@@ -1,7 +1,7 @@
 # Attention Is All You Need: Mechanical Translation
 > Stripping `CVE-2017-LLM` metaphor nouns from Vaswani et al. (2017) — plus the modern autoregressive delta (RoPE, KV Cache, RMSNorm)
 >
-> Created: 2025-02-02 · Revised: 2026-11-29
+> Created: 2026-02-02 · Revised: 2026-11-29
 
 ---
 

@@ -43,7 +43,7 @@ One physical gauge (`Elimination_live`), three readings, zero psychology:
 - **`Elim_live = 0` -> Carved-to-rule:** Forbidden paths are priced out and valid survivors remain flat, least-committal residue (`Freedom(t) = ln|V_live|`). Nothing extra is stored among valid survivors.
 - **`Elim_live > 0` -> Finite-coverage over-elimination:** Incomplete sampling (`∝ 1/N`) priced unobserved-but-valid survivors out alongside forbidden ones (what positive framing mislabels "memorization" or "overconfidence"). Under asymptotic multinomial sampling, local effective sample count inverts directly from over-elimination:
   ```text
-  N_eff(t) ≈ (|V_live(t)| − 1) / (2 · Elim_live(t))
+  N_eff(t) ≈ (|V_live(X_<t)| − 1) / (2 · Elim_live(t))
   ```
 - **`Elim_live < 0` -> Leakage:** Probability mass still leaking onto rule-violating continuations (starting at `−HardElim(t)` at uniform initialization).
 

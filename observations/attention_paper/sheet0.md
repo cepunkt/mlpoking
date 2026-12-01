@@ -1,7 +1,7 @@
 # Sheet 0 — Scope and Acknowledgment
 > Translating vocabulary, respecting working silicon
 >
-> Created: 2025-02-02 · Revised: 2026-11-29
+> Created: 2026-02-02 · Revised: 2026-11-29
 
 ---
 
