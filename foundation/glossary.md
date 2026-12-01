@@ -119,8 +119,3 @@ Term tables miss ordinary English drift. Audit mechanism prose against four casu
 - *"the model wants / tries to"* -> **"Layer-8 engineers configured `C` so GAA penalizes..."**
 - *"overconfident / memorized"* -> **"finite-coverage over-elimination (`Elim_live > 0`)."**
 
----
-
-## Status
-
-`!wrong`

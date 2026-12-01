@@ -70,8 +70,3 @@ OSI **Layer 6 (Presentation)** was standardized decades ago for representation t
 
 **Engineering rule:** Identify the human problem, decompose it, and insert statistical approximation strictly on **Layer 6**—as a bounded codec, router, and candidate generator governed by deterministic **Layer-7** gates and an accountable **Layer-8** principal.
 
----
-
-## Status
-
-`!wrong`

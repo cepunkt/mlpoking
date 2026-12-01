@@ -111,8 +111,3 @@ Treating internal ablation as causal attribution fails three ways:
 - **Sparse Autoencoders (SAEs) are external coordinate projections:** Fitting a sparse dictionary post-hoc onto residual activations imposes an observer frame foreign to the forward pass—Rorschach projection in matrix dress.
 - **Only distributional confirmation or external Layer-7 gates meet Requisite Variety (Ashby):** Because capabilities are distributed across the whole mesh, reliable control requires stage decomposition across explicit Unix-style Layer-7 boundaries rather than surgery inside a monolith.
 
----
-
-## Status
-
-`!wrong`

@@ -80,8 +80,3 @@ To build a working engineering system around a statistical plant:
 3. **Requisite variety matched to the disturbance class:** Small, decomposed sub-problems with bounded state spaces where the gate and controller outrank the plant's failure variety.
 4. **Loop closure (and `null` restoration) that survives plant failure:** When the Layer-6 codec emits an invalid or ungrounded continuation, the Layer-7 gate rejects, reroutes, or escalates to Layer 8 before the error enters downstream prefix state.
 
----
-
-## Status
-
-`!wrong`

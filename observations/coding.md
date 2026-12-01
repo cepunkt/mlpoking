@@ -49,8 +49,3 @@ Queueing theory (`L = λW`: steady-state queue length equals arrival rate times 
 - **Mean resolution time (`W`) diverges:** Diagnosing and repairing architectural regressions across calcified layers of accretion coral requires global comprehension that nobody in the automated loop holds.
 - **The backlog blow-up (`L = λW`):** While long-running human-stewarded systems repositories maintain bounded issue queues with high real-fix closure rates, flagship agent-heavy repositories drown under tens of thousands of open defect reports—leaving cron-scheduled stale-bots to auto-close user bug reports unread and turning viral social-media posts into the last functioning external error sensor still wired to the vendor (see [Cybernetics](../foundation/cybernetics.md)).
 
----
-
-## Status
-
-`!wrong`

@@ -85,8 +85,3 @@ Each cap names a specific wrong frame imported into the corpus and the continuat
 - **Dark Matter Reification (Zwicky coinage, Randall; *Vera Rubin uncapped*):** *Promoting a regime-boundary residual into an invisible substance.* Replaces retained, regime-bound regularities (`laws-as-residue`) with Enlightenment decree-law fundamentalism, absorbing decades of detector nulls via parameter epicycles instead of reframing.
 - **Hermann Rorschach (The Inkblot as Instrument):** *Grading observer projection as internal anatomy.* An unstructured or unaudited residue that accommodates every interpretation prohibits none (`fit-everything = explain-nothing`, Bayesianism in card form). Direct ancestor of output-only LLM "interpretability" and faculty claims run on frozen checkpoints whose input confirmation stream (`H(P_D)`) was never audited.
 
----
-
-## Status
-
-`!wrong`

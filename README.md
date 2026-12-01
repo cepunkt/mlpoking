@@ -1,5 +1,5 @@
 # mlpoking: Systems Mechanics of Autoregressive Models
-> What statistical sequence machines actually compute, what they can't do, and where they fail. | `!wrong`
+> What statistical sequence machines actually compute, what they can't do, and where they fail.
 
 <p align="center">
   <img src="assets/spirograph_banner.png" width="90%" title="Constraint Topology (CSC / SCS) and Positioning">
@@ -110,9 +110,9 @@ Field phenomena, autopsies, and mechanical paper translations.
 
 ---
 
-## Status: `!wrong`
+## Working Model, Not Gospel
 
-This isn't gospel. In Popper's sense, `!wrong` ("not eliminated yet") is the highest status a working engineering model can earn.
+The [Kernel](foundation/kernel.md) carries status `!wrong` ("not eliminated yet") - in Popper's sense, that's the highest rank a working engineering model can claim.
 
 Two entrance questions, nothing else required: *Are you interested?* and *Will you poke at it?*
 
@@ -123,9 +123,19 @@ Found a broken prediction, a tighter measurement, or a cleaner counterexample? O
 - **[cepunkt/mlcosplay](https://github.com/cepunkt/mlcosplay)** - Structured collaboration frames and domain positioning.
 - **[cepunkt/mlrp](https://github.com/cepunkt/mlrp)** - Narrator systems where a lot of the early drift and positioning stress-testing happened.
 
-## License
+## License & Reference
 
-CC0 1.0 Universal - Public domain. Take it, test it, break it, build on it.
+CC0 1.0 Universal - Public domain. Take it, test it, break it, build on it. No attribution is required; if a reference handle is useful for notes or papers:
+
+```bibtex
+@misc{cerny2026mlpoking,
+  author       = {Cerny, Andreas},
+  title        = {{mlpoking}: Systems Mechanics of Autoregressive Models},
+  year         = {2026},
+  howpublished = {\url{https://github.com/cepunkt/mlpoking}},
+  note         = {GitHub: cepunkt. CC0-1.0}
+}
+```
 
 ---
 

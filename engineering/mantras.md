@@ -182,8 +182,3 @@ Controlled walk: Short bounded turns + pruned dead outputs + compact constraint 
 | 9 | **Bound Self-Refeed & Re-Point at `N-1`** | Generated tokens capture the `1.0` simplex from `N-1` |
 | 10 | **Known Operator, Unknown Survivor Set** | Probe distributions empirically; enforce invariants in Layer 7 |
 
----
-
-## Status
-
-`!wrong`

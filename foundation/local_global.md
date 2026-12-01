@@ -78,8 +78,3 @@ Confident fabrication, six-fingered hands, data-composition skew, and `AI Slop` 
 
 **Engineering diagnostic (Failure-Surface Scan):** Before wiring a statistical model into a task, scan the output format for **future-determined tokens**—positions whose validity depends on a total count, a downstream clause structure, cross-file state, or external world ground truth not already resolved in `context_<t`. Every future-determined position will fail under novel inputs unless externalized into an explicit prefix plan or gated by Layer-7 code.
 
----
-
-## Status
-
-`!wrong`

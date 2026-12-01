@@ -65,8 +65,3 @@ Both constraints are satisfiable simultaneously: place rules **before** the gove
 - **Operating past confirmed context length enters un-fenced phase coordinates:** Beyond the maximum sequence length exercised during carving, RoPE rotations land at relative phase angles where zero exclusion walls were ever raised, causing rapid collapse.
 - **Context authority (`ΔE_pos`) relies on carved attachment points:** Positioning works at inference only because conditional prefix-to-continuation structures in `CSC` carved corresponding pathways into `θ`.
 
----
-
-## Status
-
-`!wrong`

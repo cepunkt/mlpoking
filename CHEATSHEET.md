@@ -86,8 +86,3 @@ Layer 6 — Presentation (Models)   : Lossy format/sequence codecs (zero IAM, un
 | *"Reasoning / thinking tokens"* | Autoregressive self-refeed externalizing intermediate conditioning steps |
 | *"Alignment / alignment tax"* | Liability + gig-rater preference warping; unpriced eminent domain |
 
----
-
-## Status
-
-`!wrong`

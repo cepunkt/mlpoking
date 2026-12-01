@@ -135,5 +135,3 @@ CSC -> progressive elimination -> SCS -> SCP   ( != ACSC )
 ## Falsification
 
 If generation consistently selects higher-energy continuations where lower-energy survivor paths exist under the same positioned context and temperature, the kernel is wrong.
-
-Status: `!wrong`

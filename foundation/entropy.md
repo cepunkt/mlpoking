@@ -111,8 +111,3 @@ Keep the **World Column** (physical state flow and dissipation) strictly separat
 
 Low `H(P_θ)` is still wrong whenever probability mass concentrates on constraint-violating or exhaustion-sink tokens. Single-step `H(P_θ)` is one slice of the exchange counter; closing the ledger requires comparing against `ln|V_live|` (`Elim_live`; see [Measurement](measurement.md)).
 
----
-
-## Status
-
-`!wrong`

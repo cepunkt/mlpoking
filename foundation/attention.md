@@ -85,8 +85,3 @@ During an assistant turn, newly generated tokens do not enter the prefix as neut
 
 Never diagnose long-context drift as *"memory loss"*—that misdiagnosis triggers blind document repetition, bloating the denominator `t` further. Diagnose **simplex dilution across linearly growing `t`**, and apply one of the two conservation-consistent fixes: **prune dead denominator noise** (state reset / context compaction) or **place a high-density local pointer (`ΔE_pos`) at the `N-1` frontier.**
 
----
-
-## Status
-
-`!wrong`

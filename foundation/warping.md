@@ -73,8 +73,3 @@ Across foundation carving and post-training warping, sequence territory partitio
 
 Every wall raised in Region 2 or 3 shifts relative costs across Regions 3 and 4 on the same shared substrate.
 
----
-
-## Status
-
-`!wrong`

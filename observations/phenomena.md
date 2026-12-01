@@ -82,8 +82,3 @@ No volume of corpus carving repairs operations omitted from the forward pass:
 - **Observed:** On small algorithmic datasets, training loss drops rapidly via memorization, validation loss stalls for thousands of steps, and validation accuracy then jumps abruptly—yet subtle adversarial perturbations still re-trigger old memorized quirks.
 - **Mechanism:** Early steps carve narrow sample-by-sample valleys; continued confirmation + weight regularization eventually raise walls around the lower-description-length relational corridor until the general path becomes least-raised across unseen inputs (a percolation threshold crossing). **Crucially, carving has no demolition crew** (see [Carving](../foundation/carving.md)): once the general corridor handles the task and the early shortcut subspace stops firing contradicted errors, **the early memorization footprints are never torn down**—they remain un-fenced legacy pockets waiting for an out-of-distribution prefix to land in them.
 
----
-
-## Status
-
-`!wrong`

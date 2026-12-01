@@ -97,8 +97,3 @@ Supply an example **strictly when copying its exact surface schema or rhythm is 
 9. **Bound Self-Refeed and Re-Point at `N-1`:** Generated tokens inject `θ`'s own valleys straight into `N-1`; keep turns short, prune dead context, and echo rules at the frontier.
 10. **Known Operator, Unknown Survivor Set:** Test output distributions empirically across edge inputs, and enforce non-negotiable invariants behind deterministic Layer-7 gates.
 
----
-
-## Status
-
-`!wrong`

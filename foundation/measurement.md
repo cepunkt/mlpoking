@@ -77,8 +77,3 @@ Open natural-language corpora have unmeasurable global `H(P_D)`, blocking honest
 - **Per-position directed geodesic neighborhoods:** Measuring pullback transport cost across layers using Fisher's information metric rather than flat Euclidean weight distances.
 - **Incomplete coverage (`1/N`), curriculum order, and checkpoint trajectories:** Mapping `Elim_live`, `N_eff`, and FFN participation ratios across controlled coverage and ordering regimes.
 
----
-
-## Status
-
-`!wrong`

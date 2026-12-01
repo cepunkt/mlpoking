@@ -158,8 +158,3 @@ For effective per-step divergence exponent `λ > 0`, initial perturbation `Δ_0`
 
  *(Note: `Δ_tol > Δ_0`, so `ln(Δ_tol / Δ_0) > 0`: finer single-step precision shrinks `Δ_0` and buys only logarithmic extra horizon against exponential trajectory separation - forcing discrete token graining and external Layer-7 restoration gates.)*
 
----
-
-## Status
-
-`!wrong`

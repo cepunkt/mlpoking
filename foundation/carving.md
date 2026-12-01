@@ -85,8 +85,3 @@ Two properties of backward chain-rule transport defeat every attempt to draw a s
 
 The parameter mesh is an **ordered, correlated error ledger wearing the costume of a weight matrix**—legible across its carving trajectory, never as a static org chart.
 
----
-
-## Status
-
-`!wrong`

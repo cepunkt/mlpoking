@@ -66,8 +66,3 @@ Many -> one, twice per step, compounded across `t`. Even though earlier `K` and 
 
 Against reality, unchosen relational interpretations and runner-up branches are gone from the walk forever—only fresh signal from the Layer-8 ape or a deterministic Layer-7 gate can inject reality contact back across the boundary.
 
----
-
-## Status
-
-`!wrong`

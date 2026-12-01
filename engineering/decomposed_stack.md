@@ -87,8 +87,3 @@ Track explicit provenance weights across the pipeline rather than flattening gue
 - **Tier 3 (Chained Statistical Cones):** Multi-hop Layer-6 continuations, discounted per hop and forbidden from outvoting Tier 1 or Tier 2.
 - **Open Human Song (Un-Gated by Choice):** Where no external comparator exists—poetry, fiction, metaphor, personal taste—cybernetic error loops do not apply and cannot be faked with gig-rater rubrics. Gate the engineering; leave open human song un-policed.
 
----
-
-## Status
-
-`[P]` first-principle derivations from `!wrong` kernel

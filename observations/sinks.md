@@ -68,8 +68,3 @@ Academic prose fluency trips `CVE-2017-LLM` in human reviewers and statistical m
 
 **Discriminator for external papers:** Ignore the title and abstract nouns; ask whether the paper states an explicit **intervention kill condition** before turning the crank, or merely trains a post-hoc classifier and christens the weights.
 
----
-
-## Status
-
-`!wrong`

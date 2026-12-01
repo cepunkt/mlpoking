@@ -70,8 +70,3 @@ Statistical models inflict severe real-world harm without a spark of sentience w
 
 The hazard is never `softmax` waking up with intent; it is humans deploying an unregulated statistical codec where deterministic safety gates belong.
 
----
-
-## Status
-
-`!wrong`

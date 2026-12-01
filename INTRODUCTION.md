@@ -92,8 +92,3 @@ Layer 6 — Presentation      : Statistical models (lossy format/sequence codecs
 - **System & agent architecture:** [Stack Boundary](engineering/stack_boundary.md) -> [Cybernetics](foundation/cybernetics.md) -> [Decomposed Stack](engineering/decomposed_stack.md) -> [Coding Autopsy](observations/coding.md)
 - **Carving dynamics & measurement:** [Carving](foundation/carving.md) -> [Warping](foundation/warping.md) -> [Measurement](foundation/measurement.md) -> [Shoulders](foundation/shoulders.md)
 
----
-
-## Status
-
-`!wrong`
