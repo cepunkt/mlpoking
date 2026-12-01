@@ -1,6 +1,8 @@
 # mlpoking: Systems Mechanics of Autoregressive Models
 > What statistical sequence machines actually compute, what they can't do, and where they fail.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729502.svg)](https://doi.org/10.5281/zenodo.24729502)
+
 <p align="center">
   <img src="assets/spirograph_banner.png" width="90%" title="Constraint Topology (CSC / SCS) and Positioning">
 </p>
@@ -132,6 +134,8 @@ CC0 1.0 Universal - Public domain. Take it, test it, break it, build on it. No a
   author       = {Cerny, Andreas},
   title        = {{mlpoking}: Systems Mechanics of Autoregressive Models},
   year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24729502},
   howpublished = {\url{https://github.com/cepunkt/mlpoking}},
   note         = {GitHub: cepunkt. CC0-1.0}
 }
