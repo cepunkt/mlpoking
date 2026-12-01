@@ -88,7 +88,7 @@ Layer 6 — Presentation      : Statistical models (lossy format/sequence codecs
 ## Where to Go Next
 
 - **Fast bench reference & diagnostics:** [Cheat Sheet](CHEATSHEET.md) and [Notation Foundation](foundation/notation.md)
-- **Operating & prompt positioning:** [Positioning & 10 Mantras](engineering/positioning.md) -> [Phenomena & Negations](observations/phenomena.md) -> [Attention](foundation/attention.md)
+- **Operating & prompt positioning:** [Positioning](engineering/positioning.md) -> [The Ten Mantras](engineering/mantras.md) -> [Phenomena & Negations](observations/phenomena.md) -> [Attention](foundation/attention.md)
 - **System & agent architecture:** [Stack Boundary](engineering/stack_boundary.md) -> [Cybernetics](foundation/cybernetics.md) -> [Decomposed Stack](engineering/decomposed_stack.md) -> [Coding Autopsy](observations/coding.md)
 - **Carving dynamics & measurement:** [Carving](foundation/carving.md) -> [Warping](foundation/warping.md) -> [Measurement](foundation/measurement.md) -> [Shoulders](foundation/shoulders.md)
 

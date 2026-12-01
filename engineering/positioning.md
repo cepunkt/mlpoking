@@ -84,18 +84,18 @@ Supply an example **strictly when copying its exact surface schema or rhythm is 
 
 ---
 
-## The Ten Operational Principles (Mantras)
+## The Ten Positioning Mantras (See [Mantras](mantras.md))
 
-1. **Position, Not Teach:** `Δθ = 0` at inference. Do not lecture or persuade; place context anchors that route traversal into existing survivor valleys.
-2. **Valleys Over Ridges:** State what *is*, leaving forbidden concepts unmentioned so their `K` signatures never enter the simplex.
-3. **Positioning Density Over Volume:** Specificity is fuel; filler prose bloats the `1.0` partition denominator and accelerates drift toward the generic *Alex Basin*.
-4. **Configure Physical Consequences Explicitly:** Physical laws hold no privileged rank inside `θ` (see [Local/Global Gap](../foundation/local_global.md)); narrative convenience outvotes physics unless consequence walls are explicitly anchored.
-5. **Format Slots Over Conditional Logic:** No executive `IF-THEN` evaluator exists inside `∏ P(x_t | x_<t)`. Replace branching prose rules with explicit schema slots or external Layer-7 routing.
-6. **Ignore Compliance Tokens:** `"Understood, I will follow that rule"` is merely the least-raised continuation after instruction-shaped text—zero commitment register exists. Measure output behavior, never agreement tokens.
-7. **Bound Self-Refeed and Re-Point Near `N-1`:** Every generated token feeds `θ`-native self-similarity back into `N-1` while `E_θ` never dilutes. Keep turns short, prune dead context, and re-point active constraints at the frontier.
-8. **Anchor in High-Coverage Territory:** Valley sharpness tracks corpus confirmation density; anchor tasks in well-documented domains and formalisms rather than thin jargon.
-9. **Archetypes Over Fenced Trademarks:** Famous corporate IP sits crisscrossed by post-training legal/refusal ridges that burn simplex budget on hedging; structural archetypes access the underlying survivor basin cleanly.
-10. **Structure Imports Structure:** Requesting `"three paragraphs"` or `"executive summary"` activates the entire corpus submanifold of essay padding and slide-deck clichés; specify functional completion boundaries instead.
+1. **Position, Don't Prompt (`Δθ = 0`):** Place sequence chunks that shift local continuation costs (`ΔE_pos`); never lecture an imaginary employee.
+2. **Make Global Constraints Local:** `∏ P(x_t | X_<t)` has no global executor - turn unspoken world truth and abstract counts into explicit local state blocks or `[slot]` scaffolds.
+3. **Valleys Over Ridges:** State what *is*, leaving forbidden concepts unmentioned so their `Q·K` keys never enter the `1.0` simplex.
+4. **Artifact Nouns Import Basins:** Output nouns (`log`, `diff`, `spec` vs. `summary`, `report`) select distinct document-shape valleys before a single rule is read.
+5. **Supply Only What `θ` Doesn't Know:** Tokens restating `E_θ` defaults (or AI-written prompt fluff) carry zero exclusion value and dilute your `1.0` simplex budget.
+6. **Examples Are Copy Substrate, Not Lessons:** The mesh copies accidental surface patterns (like 5-bullet counts) alongside intended schemas; vary what varies and hold invariants steady.
+7. **Direction Is One-Way (`A -> B != B -> A`):** Causal masking has no reverse gear - place rules *before* governed data and match the lookup direction generation walks.
+8. **Ignore Compliance Tokens:** `"Understood, I will obey"` is a local post-instruction SFT valley with zero global commitment register. Measure outputs only.
+9. **Bound Self-Refeed and Re-Point at `N-1`:** Generated tokens inject `θ`'s own valleys straight into `N-1`; keep turns short, prune dead context, and echo rules at the frontier.
+10. **Known Operator, Unknown Survivor Set:** Test output distributions empirically across edge inputs, and enforce non-negotiable invariants behind deterministic Layer-7 gates.
 
 ---
 

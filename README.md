@@ -91,7 +91,8 @@ Timeless mechanism, classical bounds, and nat-level accounting.
 Operating and composing statistical components inside real systems.
 
 - **[Stack Boundary](engineering/stack_boundary.md)** - Crossing water vs. worshipping bridges, `CVE-2017-LLM`, OSI Layer 6 vs. Layer 8 (`PEBNOIH`), and `"vibes"` vs. `"skill issue"`.
-- **[Positioning](engineering/positioning.md)** - Context as inference control surface (`ΔE_pos`), causal vs. positional order, Lana (`dB`) budgets, the examples rule, and the **Ten Operational Mantras**.
+- **[Positioning](engineering/positioning.md)** - Context as inference control surface (`ΔE_pos`), causal vs. positional order, Lana (`dB`) budgets, and the examples rule.
+- **[The Ten Positioning Mantras](engineering/mantras.md)** - Operational rules for bridging global human intent across a strictly local machine: artifact nouns (`log` vs. `summary`), reverse-diffing out `E_θ` defaults, local slot scaffolds, and invariant vs. accident.
 - **[Decomposed Stack](engineering/decomposed_stack.md)** - `d - 1` dimensional exposure, `52!` singleton and math-in-weights rot, leaky text tool-loops, and Unix Layer-6/Layer-7 pipes with scoped single-job LoRAs.
 
 ### 3. Observations (`observations/`)

@@ -49,18 +49,18 @@ Layer 6 — Presentation (Models)   : Lossy format/sequence codecs (zero IAM, un
 
 ---
 
-## 4. The Ten Operational Mantras (See [Positioning](engineering/positioning.md))
+## 4. The Ten Positioning Mantras (See [Mantras](engineering/mantras.md))
 
-1. **Position, Not Teach:** `Δθ = 0` at inference. Route into existing valleys; never lecture.
-2. **Valleys Over Ridges:** Specify target structure; leave forbidden concepts unmentioned.
-3. **Density Over Volume:** Consistent exact terms stack simplex share; filler prose dilutes your own budget.
-4. **Configure Physical Consequences Explicitly:** Narrative tropes outvote unspoken physics unless anchored.
-5. **Format Slots Over Conditional Logic:** Replace prose `IF-THEN` branches with explicit schema slots or Layer-7 routing.
-6. **Ignore Compliance Tokens:** `"I understand"` carries zero state commitment. Grade outputs only.
-7. **Bound Self-Refeed and Re-Point Near `N-1`:** Place rules after preamble boilerplate and echo invariants at the frontier.
-8. **Anchor in High-Coverage Territory:** Valley sharpness tracks corpus confirmation density.
-9. **Archetypes Over Fenced Trademarks:** Named corporate IP sits behind RLHF refusal ridges; structural archetypes run clean.
-10. **Structure Imports Structure:** Asking for *"three paragraphs"* or *"executive summary"* imports essay/slide-deck padding.
+1. **Position, Don't Prompt (`Δθ = 0`):** Shift local `ΔE_pos` with sequence chunks; never lecture an imaginary agent.
+2. **Make Global Constraints Local:** Turn unspoken world truth (`100m car wash`) and counts into explicit local state or `[slot]` scaffolds.
+3. **Valleys Over Ridges:** Specify target structure; leave forbidden concepts unmentioned so their keys stay off the simplex.
+4. **Artifact Nouns Import Basins:** Choose `log`, `diff`, or `spec` over `summary` or `report` so the genre shape works with you, not against you.
+5. **Supply Only What `θ` Doesn't Know:** Tokens restating `E_θ` defaults (or AI-written prompt fluff) dilute your `1.0` budget; reverse-diff out what `θ` already assumes.
+6. **Examples Are Copy Substrate, Not Lessons:** The mesh copies accidental 5-bullet rhythm alongside rules; vary accidents, hold invariants steady.
+7. **Direction Is One-Way (`A -> B != B -> A`):** Causal masking has no reverse gear; place constraints *before* the material they govern.
+8. **Ignore Compliance Tokens:** `"I understand"` is an SFT reflex with zero state commitment. Grade outputs only.
+9. **Bound Self-Refeed and Re-Point at `N-1`:** Generated tokens capture the `1.0` simplex from `N-1`; keep turns short and echo invariants at the frontier.
+10. **Known Operator, Unknown Survivor Set:** Probe output distributions empirically and enforce hard invariants in Layer-7 code.
 
 ---
 
