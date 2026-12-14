@@ -11,4 +11,5 @@ doi: 10.5281/zenodo.24729502
 repository-code: "https://github.com/cepunkt/mlpoking"
 url: "https://github.com/cepunkt/mlpoking"
 license: CC0-1.0
-date-released: "2026-12-01"
+version: "1.1.0"
+date-released: "2026-12-14"
