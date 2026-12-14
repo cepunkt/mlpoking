@@ -96,6 +96,7 @@ Operating and composing statistical components inside real systems.
 - **[Positioning](engineering/positioning.md)** - Context as inference control surface (`ΔE_pos`), causal vs. positional order, Lana (`dB`) budgets, and the examples rule.
 - **[The Ten Positioning Mantras](engineering/mantras.md)** - Operational rules for bridging global human intent across a strictly local machine: artifact nouns (`log` vs. `summary`), reverse-diffing out `E_θ` defaults, local slot scaffolds, and invariant vs. accident.
 - **[Decomposed Stack](engineering/decomposed_stack.md)** - `d - 1` dimensional exposure, `52!` singleton and math-in-weights rot, leaky text tool-loops, and Unix Layer-6/Layer-7 pipes with scoped single-job LoRAs.
+- **[Single-Pass Hallucination Tripwire](engineering/hallucination_tripwire.md)** - Zero-parameter Two-Wing geodesic ditches (`¬Coast ∧ ¬Panic`), `Post-Sublayer RMSNorm` collinear norm surges, privacy-evicting Ashby `LoRA` twins (`2 × 2` rare-recall rescue), and `0`-vocabulary bidirectional strip-chart readers.
 
 ### 3. Observations (`observations/`)
 Field phenomena, autopsies, and mechanical paper translations.
@@ -124,6 +125,7 @@ Found a broken prediction, a tighter measurement, or a cleaner counterexample? O
 
 - **[cepunkt/mlcosplay](https://github.com/cepunkt/mlcosplay)** - Structured collaboration frames and domain positioning.
 - **[cepunkt/mlrp](https://github.com/cepunkt/mlrp)** - Narrator systems where a lot of the early drift and positioning stress-testing happened.
+- **[cepunkt/mltripwire](https://github.com/cepunkt/mltripwire)** - Single-pass geodesic hallucination tripwire, privacy-evicting Ashby `LoRA` twins, and `0`-vocabulary strip-chart readers (Apache-2.0).
 
 ## License & Reference
 
