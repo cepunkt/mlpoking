@@ -49,11 +49,11 @@ norm_scale(t) = ref_L2 / ‖h_L(t)‖_2          (pure Pre-Norm)
               = ‖h_L(t)‖_2 / ref_L2          (Post-Sublayer RMSNorm)
 
 coast_wing(t) = sqrt( ref_mid / max(D_KL,mid(t), ε · ref_mid) ) · norm_scale(t)
-panic_wing(t) = sqrt( D_KL,fin(t) / ref_fin ) · norm_scale(t) · (1 + sink_delim(t))
+panic_wing(t) = sqrt( D_KL,fin(t) / ref_fin ) · norm_scale(t) · (1 + λ_sink · sink_delim(t))
 two_wing(t)   = max( coast_wing(t), panic_wing(t) )
 ```
 
-flags both low-entropy post-training chute slides and high-clash readout panics inside a single forward pass.
+(with `λ_sink ≥ 0`, setting `λ_sink = 0` in head-averaged multi-head Tier-0 scoring when raw per-layer delimiter sinks are passed directly to the §4 strip-chart channels) flags both low-entropy post-training chute slides and high-clash readout panics inside a single forward pass.
 
 ---
 
