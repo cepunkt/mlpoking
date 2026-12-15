@@ -1,7 +1,7 @@
 # Glossary — Canonical Mechanism Vocabulary, Boundary Verdicts, and Closed Exploit Ports
 > Precision engineering handles, provenance discipline, and rejected `CVE-2017-LLM` metaphor injections
 >
-> Created: 2026-05-26 · Revised: 2026-11-30
+> Created: 2026-05-26 · Revised: 2026-11-30 · Operational & telemetry handles: [Engineering Glossary](../engineering/glossary.md)
 
 ---
 

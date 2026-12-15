@@ -68,5 +68,5 @@ Academic prose fluency trips `CVE-2017-LLM` in human reviewers and statistical m
 
 **Discriminator for external papers:** Ignore the title and abstract nouns; ask whether the paper states an explicit **intervention kill condition** before turning the crank, or merely trains a post-hoc classifier and christens the weights.
 
-*(For the constructive single-pass detection & `null`-abstention architecture built directly from these mechanics—combining zero-parameter Two-Wing geodesic ditches, privacy-evicting Ashby twins, and `0`-vocabulary bidirectional strip-chart readers—see [Single-Pass Hallucination Tripwire](../engineering/hallucination_tripwire.md).)*
+*(For the constructive single-pass detection & `null`-restoration architecture built directly from these mechanics, see [White-Box Trajectory Telemetry](../engineering/trajectory_telemetry.md), [Cramped Reference Cones](../engineering/reference_cones.md), [`0`-Vocabulary Bidirectional Path Reading](../engineering/zero_vocab_paths.md), and [Von Neumann Restoration Gates](../engineering/restoration_gates.md).)*
 

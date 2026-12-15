@@ -91,13 +91,19 @@ Timeless mechanism, classical bounds, and nat-level accounting.
 - **[Glossary](foundation/glossary.md)** - Canonical engineering handles, provenance axes, boundary-verdict nouns, and closed metaphor exploit ports.
 
 ### 2. Engineering (`engineering/`)
-Operating and composing statistical components inside real systems.
+Operating, sizing, and composing statistical components inside real systems.
 
 - **[Stack Boundary](engineering/stack_boundary.md)** - Crossing water vs. worshipping bridges, `CVE-2017-LLM`, OSI Layer 6 vs. Layer 8 (`PEBNOIH`), and `"vibes"` vs. `"skill issue"`.
 - **[Positioning](engineering/positioning.md)** - Context as inference control surface (`ΔE_pos`), causal vs. positional order, Lana (`dB`) budgets, and the examples rule.
 - **[The Ten Positioning Mantras](engineering/mantras.md)** - Operational rules for bridging global human intent across a strictly local machine: artifact nouns (`log` vs. `summary`), reverse-diffing out `E_θ` defaults, local slot scaffolds, and invariant vs. accident.
+- **[Architecture Sizing (`d × L × H`)](engineering/sizing.md)** - `K(rule)` readout nozzles vs. `K(table)` `FFN` volume, `L < L_req` hop starvation vs. `L ≫ L_req` travel stiffness, `H` parallel `1.0`-simplex slack, and the `3`-point bench bracket.
 - **[Decomposed Stack](engineering/decomposed_stack.md)** - `d - 1` dimensional exposure, `52!` singleton and math-in-weights rot, leaky text tool-loops, and Unix Layer-6/Layer-7 pipes with scoped single-job LoRAs.
-- **[Single-Pass Hallucination Tripwire](engineering/hallucination_tripwire.md)** - Zero-parameter Two-Wing geodesic ditches (`¬Coast ∧ ¬Panic`), `Post-Sublayer RMSNorm` collinear norm surges, privacy-evicting Ashby `LoRA` twins (`2 × 2` rare-recall rescue), and `0`-vocabulary bidirectional strip-chart readers.
+- **[White-Box Trajectory Telemetry](engineering/trajectory_telemetry.md)** - Climb-gated Two-Wing geodesic ditches (`¬Coast ∧ ¬Panic`) and full-depth `lm_head`-free horizontal `1.0`-simplex binding.
+- **[Cramped Reference Cones (Low-Pass Parity)](engineering/reference_cones.md)** - Why generalist LLM judges invert (`r < 0`), structural Kolmogorov low-pass filtering (`60%+` noise rejection + `k = 1` singleton eviction), one-sided `S_out`, `Parallel - Series` chutes, and `Bridge B` cross-tokenizer `nat` conservation.
+- **[`0`-Vocabulary Bidirectional Path Reading](engineering/zero_vocab_paths.md)** - Lexical camouflage vs. `0`-vocab `[T × C]` telemetry, lifting `-∞` causal blinders (`A ↔ B`) across bridge wakes, `Short / Medium / Full` scale triangulation, and the Aperture-Supervision Law.
+- **[Normalization Topologies & Euclidean Traps](engineering/euclidean_traps.md)** - `Pre-Norm` vs. `Post-Norm` / `Post-Sublayer RMSNorm` sign flips, `1 / H` head-averaging washout, damper clamping (`"H-Neurons"`) manufacturing phantom overconfidence, and duplicate-prompt benchmark leakage.
+- **[Von Neumann Restoration Gates & Traversal Policy](engineering/restoration_gates.md)** - Parallel independent organs vs. Stage-2 BERT stacking (`DPI`), Out-of-Fold gate calibration, the five physical traversal states (`Common | Worked | Singleton Chute | Bluff | Drift`), and `clinical_triage` vs. `benchmark_audit` Layer-7 policies.
+- **[Engineering Glossary](engineering/glossary.md)** - Operational definitions for stack boundaries, `d × L × H` sizing, trajectory telemetry, low-pass reference cones, `0`-vocab path readers, and restoration gates.
 
 ### 3. Observations (`observations/`)
 Field phenomena, autopsies, and mechanical paper translations.
