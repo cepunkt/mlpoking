@@ -79,6 +79,7 @@ Timeless mechanism, classical bounds, and nat-level accounting.
 - **[Cybernetics](foundation/cybernetics.md)** - Wiener, Ashby's Requisite Variety, Conant-Ashby `C_model`, von Neumann gates, and why models cannot return `null`.
 - **[The Flip](foundation/flip.md)** - Negative completeness, initialization closure, raise-only dynamics (`Σ ∂L/∂z_v = 0`), and `C` as a Layer-8 fossil.
 - **[Architecture](foundation/architecture.md)** - Pre-carve vs. corpus elimination, fixed `L`-hop budgets, `ansurance` (anti-silence), and the Kirchhoff decomposability wall.
+- **[Geometry](foundation/geometry.md)** - Why nothing in the forward pass computes Euclidean distance, the three mathematical floors (Simplex `nats`, Non-Linear Folding, Euclidean Shadows), and honest shadow reading.
 - **[Entropy](foundation/entropy.md)** - Shannon wire surprise vs. Boltzmann landscape costs, why `θ` holds nats rather than bits, and Jaynes' two-column split.
 - **[Graining](foundation/graining.md)** - The two irreversible per-step compressions against reality (attention mixture collapse + sampling stamp) and why discrete quantization is forced.
 - **[Attention](foundation/attention.md)** - Conserved `1.0` Noether simplex vs. linearly growing `t`, exact KV storage, simplex outbidding, and autoregressive self-refeed.
@@ -145,4 +146,4 @@ CC0 1.0 Universal - Public domain. Take it, test it, break it, build on it. No a
 
 ---
 
-*Hypotheses non fingo.*
+*Ex hominibus, per machinam.*

@@ -1,0 +1,10 @@
+# Raw / uncompressed source assets
+**/raw/
+*.orig.*
+*.xcf
+*.psd
+
+# OS & editor scratch
+.DS_Store
+*~
+*.swp
