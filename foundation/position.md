@@ -41,7 +41,7 @@ The architecture only built the coordinate room;
 the recency discount curve is a carved portrait of corpus mutual-information decay.
 ```
 
-Even architectures stripped of explicit positional encodings (`NoPE`) carve positional coordinates directly out of the causal mask's triangular asymmetry (position `t` averages over `t` visible terms, leaking `t` via variance) because reducing corpus surprise requires tracking `N-1`.
+Even architectures stripped of explicit positional encodings (`NoPE`) carve positional coordinates directly out of the causal mask's triangular asymmetry (position `t` averages over `t + 1` visible terms, leaking `t` via variance) because reducing corpus surprise requires tracking `N-1`.
 
 ---
 
@@ -49,10 +49,10 @@ Even architectures stripped of explicit positional encodings (`NoPE`) carve posi
 
 Conflating **causal order** with **raw token index `0`** hides a second carved positional effect at the very head of a sequence:
 
-1. **Small-`t` simplex starvation at the entry head:** By Noether conservation (see [Attention](attention.md)), `Σ_{i=1}^t w_i = 1` holds even at `t = 1..20`, when only a handful of positions exist and document headers carry boilerplate, titles, or delimiters rather than resolving content. With `1.0` of relevance budget forced onto positions carrying zero task payload, flow concentrates on structural null positions (position `0` / BOS / delimiter attention sinks) as harmless rescale parking.
+1. **Small-`t` simplex starvation at the entry head:** By Noether conservation (see [Attention](attention.md)), `Σ_{j=0}^t w_{t,j} = 1` holds even at `t = 0..19`, when only a handful of positions exist and document headers carry boilerplate, titles, or delimiters rather than resolving content. With `1.0` of relevance budget forced onto positions carrying zero task payload, flow concentrates on structural null positions (position `0` / BOS / delimiter attention sinks) as harmless rescale parking.
 2. **What gets carved at the head:** GAA does not carve *"rely on position 0 for content"*; for early preamble indices it carves **"park unused simplex budget here and discount content readout."** That carve is un-contradicted across pre-training corpora (document preambles rarely hold the local continuation answer)—and counterproductive when an operator stuffs critical session constraints into the opening lines of a prompt.
 3. **Two axes, opposite gradients:**
-   - **Causal axis (`P(x_t | x_<t)`):** Constraints must sit **before** the material they govern so downstream tokens are conditioned from generation step `1` rather than retro-fitted after commitment.
+   - **Causal axis (`P(x_t | x_<t)`):** Constraints must sit **before** the material they govern so downstream tokens are conditioned from generation step `0` rather than retro-fitted after commitment.
    - **Positional-carve axis:** Constraints buried in the cold preamble zone sit where `θ` was carved to park idle budget; constraints placed **after preamble framing and echoed near `N-1`** capture active readout share.
 
 Both constraints are satisfiable simultaneously: place rules **before** the governed work in causal order, and **outside preamble boilerplate / re-pointed near `N-1`** in positional order.

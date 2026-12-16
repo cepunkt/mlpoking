@@ -20,7 +20,7 @@ Removing `W_E` completely (**`0` vocabulary embeddings**) and resampling `L`-lay
 
 ## 2. Lifting the `-∞` Causal Blindfold (`A ↔ B` Bridge Wakes) `[P]`
 
-An autoregressive plant (`∏_t P(x_t | x_<t)`) operates behind a strict upper-triangular `-∞` causal mask ([Architecture](../foundation/architecture.md)): at step `t_0`, it has zero visibility into tokens `t_0 + 1 .. T`. A causal online monitor (`≤ t_0`) inherits the exact same blindfold.
+An autoregressive plant (`∏_{t=0}^{T-1} P(x_t | x_<t)`) operates behind a strict upper-triangular `-∞` causal mask ([Architecture](../foundation/architecture.md)): at step `t_0`, it has zero visibility into tokens `t_0 + 1 .. T - 1`. A causal online monitor (`≤ t_0`) inherits the exact same blindfold.
 
 Consider a **valid cross-domain bridge** where generation steps legally from `Subdomain 1` into `Subdomain 2` at frontier token `t_0`:
 - At `t_0`, `Cone 1` surprise spikes sharply *before* `Cone 2` has accumulated enough post-transition tokens (`t_0 + 1 .. t_0 + k`) to lock onto the new corridor.

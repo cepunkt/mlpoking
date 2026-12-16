@@ -12,7 +12,7 @@ Generation resolves one position at a time from local conditional costs at step 
 Autoregressive factorization contains no term where a global constraint can live:
 
 ```text
-P(sequence) = ∏_{t=1}^n P(position_t | context_<t)
+P(sequence) = ∏_{t=0}^{n-1} P(position_t | context_<t)
 ```
 
 - No executive observer evaluates the whole realization against a global contract.

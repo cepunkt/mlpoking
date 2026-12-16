@@ -7,7 +7,7 @@
 
 ## One Root Tension
 
-Almost every "prompting failure" is the same structural collision: **your intent lives in global invariants and unspoken boundary conditions (`ACSC`), while the model resolves one local token at a time across sealed parameters (`Δθ = 0`) under a conserved `1.0` relevance budget (`Σ_{i=1}^t w_i = 1`).**
+Almost every "prompting failure" is the same structural collision: **your intent lives in global invariants and unspoken boundary conditions (`ACSC`), while the model resolves one local token at a time across sealed parameters (`Δθ = 0`) under a conserved `1.0` relevance budget (`Σ_{j=0}^t w_{t,j} = 1`).**
 
 ```text
 P(token | context) ∝ exp( -[ E_θ + ΔE_pos ] / T )
@@ -118,7 +118,7 @@ When wire-format examples are genuinely needed:
 
 **Causal masking has no reverse gear - place constraints *before* the material they govern, and state facts in the lookup direction generation walks.**
 
-Upper-triangular `-∞` masking means token `t` reads `1 .. t` and never `> t` (see [Position](../foundation/position.md), [Sheet 3](../observations/attention_paper/sheet3.md)). Putting rules *after* a 20-page document forces generation to retro-fit an unconditioned read; confirming `"X maps to Y"` does not automatically carve `"which key maps to Y?"`
+Upper-triangular `-∞` masking means token `t` reads `0 .. t` and never `> t` (see [Position](../foundation/position.md), [Sheet 3](../observations/attention_paper/sheet3.md)). Putting rules *after* a 20-page document forces generation to retro-fit an unconditioned read; confirming `"X maps to Y"` does not automatically carve `"which key maps to Y?"`
 
 ```text
 Retro-fitted:   [10,000-token log dump] -> "Extract only auth timeouts from the above."

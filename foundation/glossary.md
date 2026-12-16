@@ -70,7 +70,7 @@ Quantization boundaries where many-to-one collapse erases reality contact across
 - **`Elimination_live(t)`:** `ln|V_live(X_<t)| − H(P_θ(X_t | X_<t))` in nats (`= Elim_nom(t) − HardElim(t)`). Reads `0` when carved-to-rule, `> 0` under finite-coverage over-elimination (`N_eff ≈ (|V_live| - 1)/(2 · Elim_live)`), and `< 0` under invalid-path leakage.
 
 ### Attention Simplex and Autoregressive Self-Refeed
-Conserved unit relevance budget (`Σ_{i=1}^t w_i = 1`, Noether) split across `t` linearly growing denominator claimants. Because KV caches hold prior vectors to floating-point precision, constraints are outbid rather than erased—and model-generated tokens refed at `N-1` inject `θ`-native self-similarity that progressively captures simplex share toward cheap `θ` defaults.
+Conserved unit relevance budget (`Σ_{j=0}^t w_{t,j} = 1`, Noether) split across `t + 1` linearly growing denominator claimants (`0 .. t`). Because KV caches hold prior vectors to floating-point precision, constraints are outbid rather than erased—and model-generated tokens refed at `N-1` inject `θ`-native self-similarity that progressively captures simplex share toward cheap `θ` defaults.
 
 ### Lana Unit (`La`)
 Decibel-style (`dB`) operational ratio comparing **positional thrust (`ΔE_pos`) against base topology gravity (`E_θ`)** (`1 La ≈ 1%` relative odds shift against `E_θ`), used where open-corpus `H(P_D)` is unmeasured.

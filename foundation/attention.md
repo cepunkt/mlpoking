@@ -13,15 +13,15 @@ What ML folklore calls "attention" is weighted vector aggregation under a strict
 Aggregation(Q, K, V) = softmax(Q · K^T / √d_k) V
 ```
 
-For each query position `t` and head, `Q_t · K_i` dot products score every causally visible position `i ∈ {1, ..., t}`, and softmax normalizes those scores onto the standard simplex:
+For each query position `t` and head, `Q_t · K_i` dot products score every causally visible position `i ∈ {0, ..., t}`, and softmax normalizes those scores onto the standard simplex:
 
 ```text
-w_i = exp(Q_t · K_i / √d_k) / Σ_{j=1}^t exp(Q_t · K_j / √d_k),      Σ_{i=1}^t w_i = 1
+w_i = exp(Q_t · K_i / √d_k) / Σ_{j=0}^t exp(Q_t · K_j / √d_k),      Σ_{i=0}^t w_i = 1
 ```
 
 That normalized fractions sum to `1.0` is trivial algebra; the load-bearing physical mechanism is the collision between **a conserved unit budget and a linearly growing partition denominator**:
-1. **Conserved unit budget (Noether):** Shift-invariance of scores (`s_i -> s_i + c`) locks total relevance mass at `1.0` (and locks step-wise score gradients to zero sum, `Σ_{i=1}^t ∂L/∂s_i = 0`). Neither parameter count, nor score magnitude, nor advertising a `1M`-token context window creates a single extra milligram of relevance budget.
-2. **Linearly growing denominator (`t`):** Every token appended to the sequence (`t = 1, 2, ..., N`) adds one more positive `exp(Q_t · K_j / √d_k)` claimant to the partition denominator. At `t = 10`, ten claimants split `1.0`; at `t = 100,000`, one hundred thousand claimants compete inside that identical `1.0` budget. For any position to gain relevance share, competing positions must lose share.
+1. **Conserved unit budget (Noether):** Shift-invariance of scores (`s_i -> s_i + c`) locks total relevance mass at `1.0` (and locks step-wise score gradients to zero sum, `Σ_{i=0}^t ∂L/∂s_i = 0`). Neither parameter count, nor score magnitude, nor advertising a `1M`-token context window creates a single extra milligram of relevance budget.
+2. **Linearly growing denominator (`t + 1`):** Every token appended to the sequence (`t = 0, 1, ..., N - 1`) adds one more positive `exp(Q_t · K_j / √d_k)` claimant to the partition denominator. At `t = 9`, ten claimants (`0..9`) split `1.0`; at `t = 99,999`, one hundred thousand claimants compete inside that identical `1.0` budget. For any position to gain relevance share, competing positions must lose share.
 
 ---
 
@@ -49,8 +49,8 @@ The early constraint's `K` and `V` vectors never left the cache; they lost the c
 Both boundaries of the forward pass obey exact Noether simplex conservation:
 
 ```text
-Input / Context Simplex -> fixed relevance budget (Σ_{i=1}^t w_i = 1) over linearly growing t
-Output Readout Simplex  -> fixed probability budget (Σ_{v=1}^{|V|} P_v = 1) over vocabulary |V|
+Input / Context Simplex -> fixed relevance budget (Σ_{i=0}^t w_i = 1) over linearly growing t + 1 claimants
+Output Readout Simplex  -> fixed probability budget (Σ_{v ∈ V} P_v = 1) over vocabulary |V|
 The Mesh Between        -> carved topology θ pricing transport between the two simplexes
 ```
 

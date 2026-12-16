@@ -7,7 +7,7 @@
 
 ## 1. The Parallel-Carving Constraint
 
-Autoregressive continuation requires predicting token `t + 1` strictly from prefix `1 .. t`. During foundation carving, however, an entire sequence `[x_1, ..., x_T]` sits in GPU memory simultaneously so all `T` next-token predictions can execute in one parallel matrix multiply. Without a causal barrier, position `t` would read `x_{t+1}` directly from the unmasked simplex—collapsing the task into trivial identity copying useless at inference.
+Autoregressive continuation requires predicting token `t + 1` strictly from prefix `0 .. t`. During foundation carving, however, an entire sequence `[x_0, ..., x_{T-1}]` sits in GPU memory simultaneously so all `T` next-token predictions can execute in one parallel matrix multiply. Without a causal barrier, position `t` would read `x_{t+1}` directly from the unmasked simplex—collapsing the task into trivial identity copying useless at inference.
 
 ---
 
@@ -40,5 +40,5 @@ Zero weight yields `0.0 × V_j = 0` in the forward mixture and zero gradient pat
 That single triangular matrix locks three permanent properties into the artifact:
 
 1. **Strict causal directionality (`A -> B != B -> A`):** Confirming `[A, B]` updates the conditional cost landscape `P(· | A)` while never exposing `A` as a target conditioned on `B`. Forward carving grants zero reverse lookup (the Reversal Failure).
-2. **Linearly growing denominator (`t = 1 .. T`):** Row `0` splits its `1.0` budget across `1` claimant; row `t` splits that identical `1.0` budget across `t + 1` claimants—creating both **small-`t` preamble simplex starvation** at the top of the triangle and **large-`t` denominator dilution** at the bottom (see [Attention](../../foundation/attention.md), [Position](../../foundation/position.md)).
+2. **Linearly growing denominator (`t = 0 .. T - 1`):** Row `0` splits its `1.0` budget across `1` claimant; row `t` splits that identical `1.0` budget across `t + 1` claimants—creating both **small-`t` preamble simplex starvation** at the top of the triangle and **large-`t` denominator dilution** at the bottom (see [Attention](../../foundation/attention.md), [Position](../../foundation/position.md)).
 3. **Implicit coordinate leakage (`NoPE`):** Even without explicit positional encodings, row `t` averages `t + 1` value vectors while row `0` passes `V_0` unaveraged; activation variance shrinks as `~1/(t + 1)`, allowing `GAA` to carve coarse positional awareness directly from the mask's triangular asymmetry.

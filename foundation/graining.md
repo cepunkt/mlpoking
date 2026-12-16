@@ -13,7 +13,7 @@ At every autoregressive step, the forward pass executes two many-to-one compress
 
 ### 1. Compression One — Attention Mixture Collapse
 
-Prior to resolving step `t`, the sequence prefix admits multiple competing ways earlier positions could relate to the real-world problem. Across each layer and head, `Q·K` dot products score visible positions, softmax normalizes those scores onto the `1.0` simplex, and multiplication by `V` passes **one collapsed vector sum (`Σ_{i=1}^t w_i V_i`)** forward to steer the frontier state.
+Prior to resolving step `t`, the sequence prefix admits multiple competing ways earlier positions could relate to the real-world problem. Across each layer and head, `Q·K` dot products score visible positions, softmax normalizes those scores onto the `1.0` simplex, and multiplication by `V` passes **one collapsed vector sum (`Σ_{j=0}^t w_{t,j} V_j`)** forward to steer the frontier state.
 
 **What is erased against reality:** *Which individual relational interpretations competed, which runner-up pairings nearly won, and why.* Only the single weighted vector resultant survives into the frontier state that constructs the readout.
 

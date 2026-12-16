@@ -13,7 +13,7 @@ Two foundation facts already explain almost all ungrounded completions with zero
 1. **Anti-Silence (`ansurance`, `Σ_{v ∈ V} P_v = 1`):** Silence is illegal on a `1.0` simplex (see [Architecture](../foundation/architecture.md)); the forward pass cannot return `null`, and `<EOS>` was walled off immediately after prompts.
 2. **The Local/Global Gap (`∏ P(x_t | x_<t)`):** Local syntactic fluency was confirmed billions of times into deep bedrock, while missing world facts carry zero exclusion walls (see [Local/Global Gap](../foundation/local_global.md)).
 
-Combine those two, and whenever a prefix lacks a confirmed grounded route—or exceeds the `L`-layer hop budget—probability mass *must* still sum to `1.0`, so it flows smoothly down locally fluent syntax onto whichever surviving token sits least-raised. (That identical anti-silence rule on the input simplex, `Σ_{i=1}^t w_i = 1`, produces token attention sinks in §3.)
+Combine those two, and whenever a prefix lacks a confirmed grounded route—or exceeds the `L`-layer hop budget—probability mass *must* still sum to `1.0`, so it flows smoothly down locally fluent syntax onto whichever surviving token sits least-raised. (That identical anti-silence rule on the input simplex, `Σ_{j=0}^t w_{t,j} = 1`, produces token attention sinks in §3.)
 
 When interpretability classifiers select sparse internal units that co-fire during ungrounded completions ("H-Neurons"), they are measuring **the footprint of the landing, not the foot**—phenometry mistaken for anatomy.
 
@@ -51,7 +51,7 @@ Literature on "massive activations" and "sinks" routinely conflates two mechanic
 
 | Sink Class | Geometric Object | Regime & Mechanism |
 |------------|------------------|--------------------|
-| **Attention Sinks** | **Sequence positions / tokens** (position `0`, `<BOS>`, structural delimiters) | **Forward simplex conservation (`Σ_{i=1}^t w_i = 1`):** At small `t` (preamble starvation; see [Position](../foundation/position.md)) or when no prior token carries relevant content, the `1.0` budget must still land somewhere; GAA parks unused simplex mass on content-null positions whose value projections contribute negligible perturbation. |
+| **Attention Sinks** | **Sequence positions / tokens** (position `0`, `<BOS>`, structural delimiters) | **Forward simplex conservation (`Σ_{j=0}^t w_{t,j} = 1`):** At small `t` (preamble starvation; see [Position](../foundation/position.md)) or when no prior token carries relevant content, the `1.0` budget must still land somewhere; GAA parks unused simplex mass on content-null positions whose value projections contribute negligible perturbation. |
 | **Residual / FFN Magnitude Sinks** | **Feature dimensions / channels** inside hidden vectors | **Backward gradient regulation (Regime B; see [Carving](../foundation/carving.md)):** Because `RMSNorm` / `LayerNorm` Jacobians scale backward gradients roughly inversely with input norm, localized dimensions inflate their norms under persistent zero-mean error pressure, acting as adaptive rescale dampers that stabilize carving. |
 
 Both function as **rescale / parking regulators** rather than semantic payload carriers—which is why naively clipping them during training destabilizes optimization while suppressing them at inference merely shifts landing coordinates.

@@ -43,7 +43,7 @@ Architecture defines *which freedom set exists at all*. Foundation carving repri
 For vocabulary size `|V|`, the joint sequence space over length `n` grows as a `|V|^n` tree. Autoregressive factorization reduces that joint space to a one-dimensional walk of local conditionals:
 
 ```text
-P(sequence) = ∏_{t=1}^n P(position_t | context_<t)
+P(sequence) = ∏_{t=0}^{n-1} P(position_t | context_<t)
 ```
 
 Autoregression converts *"represent the exponential joint distribution"* into *"walk one sequential path at linear step cost"*—Monte Carlo commitment per token:
@@ -63,7 +63,7 @@ Just as network protocols bound traversal via hop counts (Perlman), sequence arc
 ## Ansurance (Anti-Silence: Silence Is Illegal on a `1.0` Simplex)
 
 **Anti-Silence:** *Silence is illegal on a `1.0` simplex.* Because human corpus records (`CSC`) always had a next token prior to document end, and because output softmax normalization (`Σ_{v ∈ V} P_v = 1`, Noether) maps every `L`-hop forward pass onto the standard simplex with no `null` state, the carved mesh exhibits **ansurance**:
-- **Guaranteed answer-class, zero `null`:** Every input prefix resolves to `1.0` of probability mass across `|V|` and stamps a token—flow lands in whichever surviving basin sits least-raised. (The identical anti-silence law on the input simplex, `Σ_{i=1}^t w_i = 1`, forces unused relevance mass onto position-`0` attention sinks.)
+- **Guaranteed answer-class, zero `null`:** Every input prefix resolves to `1.0` of probability mass across `|V|` and stamps a token—flow lands in whichever surviving basin sits least-raised. (The identical anti-silence law on the input simplex, `Σ_{j=0}^t w_{t,j} = 1`, forces unused relevance mass onto position-`0` attention sinks.)
 - **Why `<EOS>` is not internal silence:** Inside `θ`, `<EOS>` is just another competing vocabulary ID on the `1.0` simplex; if refed without an outer check, `θ` continues emitting tokens past `<EOS>` indefinitely. Generation stops only because an **external Layer-7 loop condition** (`if token == EOS_ID: break`) intercepts that token—and corpus/SFT carving walled `<EOS>` off immediately after prompts until an answer-shaped turn has already been emitted.
 - **Opposite degeneracy from deterministic routing:** In Perlman's Spanning Tree Protocol (`RIGHT ≈ ¬loop`), constraints are strong and totally ordered, collapsing the survivor set onto the unique loop-free solution. In natural language, corpus constraints leave astronomically degenerate survivor sets; hardware routing *solves*, whereas language meshes *continue*.
 - **Why fabrication has no dedicated organ:** When a grounded path to external world truth is absent from `θ` or exceeds the `L`-hop budget, anti-silence still forces a return value—landing on the least-raised surviving neighborhood.

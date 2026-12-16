@@ -43,7 +43,7 @@ K = X @ W_K                                   # (t, d_k)
 V = X @ W_V                                   # (t, d_v)
 
 scores  = (Q @ K.T) / sqrt(d_k) + causal_mask # (t, t)
-weights = softmax(scores)                     # Σ_{j=1}^t w_{i,j} = 1.0
+weights = softmax(scores)                     # Σ_{j=0}^i w_{i,j} = 1.0
 out     = weights @ V                         # collapsed mixture Σ w_{i,j} V_j
 ```
 

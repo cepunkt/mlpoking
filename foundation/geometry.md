@@ -11,7 +11,7 @@ A persistent category error in machine-learning interpretability treats intermed
 
 At run time (`Δθ = 0`), **not a single operator in an autoregressive transformer computes or minimizes Euclidean distance**. Every step resolves **two conserved `1.0` probability simplex allocations** locked by Noether shift symmetry (`softmax(s + c · 1) = softmax(s)`):
 
-1. **The Input / Context Simplex (`Σ_{j ≤ t} w_{t,j} = 1.0`):** Collapses variable-length causal history `[1 .. t]` into one weighted value mixture `u_t = Σ_{j ≤ t} w_{t,j} V_j` (see [Attention](attention.md)).
+1. **The Input / Context Simplex (`Σ_{j=0}^t w_{t,j} = 1.0`):** Collapses variable-length causal history `[0 .. t]` into one weighted value mixture `u_t = Σ_{j=0}^t w_{t,j} V_j` (see [Attention](attention.md)).
 2. **The Output / Continuation Simplex (`Σ_{v ∈ V} P_θ(v | X_<t) = 1.0`):** Converts unembedding logit energies `z_v = -E_v` into a normalized Boltzmann survivor distribution `P_θ(v) = exp(z_v / T) / Z` (see [Architecture](architecture.md), [Entropy](entropy.md)).
 
 ---
@@ -52,5 +52,5 @@ Calling `‖h_l‖_2`, pairwise cosines, and `SVD` effective rank `d_eff` **Eucl
 ## 4. Operational Reading Discipline
 
 1. **Start on Floor 1 (`nats`):** Establish what actually happened to exclusion walls, survivor flatness, and trajectory displacement on the probability simplex (`D_KL`, `Loss = H(P_D) + D_KL`, `Elim_live`, reference-cone differentials).
-2. **Trace transmission across Floor 2 (folding lenses):** Inspect input attention simplexes (`Σ w_i = 1`), layerwise readout projections (`P_l`), and first-order step tangents (`δz = J(θ) Δθ`) to identify which stage folded, saturated, or throttled the simplex shift.
+2. **Trace transmission across Floor 2 (folding lenses):** Inspect input attention simplexes (`Σ_{j=0}^t w_{t,j} = 1`), layerwise readout projections (`P_l`), and first-order step tangents (`δz = J(θ) Δθ`) to identify which stage folded, saturated, or throttled the simplex shift.
 3. **Read Floor 3 strictly as substrate mechanics:** Use `‖h_l‖_2`, channel participation ratios, `d_eff / d`, and weight cosines to diagnose throat capacity, nozzle packing, and backward `1 / ‖x‖_2` damping—remembering that large Euclidean weight motion inside a normalization null space produces **`0.0` Floor-1 logit change**, while small coherent fork repricing can flip `> 90%` of Floor-1 rollouts while leaving `d_eff` untouched.

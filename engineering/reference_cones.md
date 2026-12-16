@@ -35,6 +35,9 @@ A single positive likelihood score still conflates *"rare specialist phrasing"* 
 - **Connected-manifold border overlap:** Where adjacent sub-domains touch continuously, strictly disjoint training partitions spike artificial boundary surprise during legal `A → B` transitions. Overlapping adjacent cone training slices by a narrow border band (`~10%` transition zone) eliminates seam false-alarms while keeping handoffs visible to downstream sequence readers.
 
 ### 2. `Parallel` (Domain Reality) vs. Label-Free `Series` (Plant Bluff Chute) Cones
+
+Classical RF and wireline receivers measure channel distortion by injecting an active **pilot tone** (*priming ping*) across the link. Where a statistical generator's weights are frozen or closed (`Δθ = 0`, no pilot port), verification instead refracts the emitted text across **passive priming shadows**—compact reference cones pre-carved from known constraint regimes:
+
 - **Parallel Cones (`Cone +`):** Carved on external domain records to anchor valid domain corridors.
 - **Series Cones (`Cone −`):** Carved **with zero ground-truth labels** on raw unlabelled completions emitted by the target plant itself across broad query sweeps. Because the cramped low-pass throat drops the plant's rare factual tails while retaining its high-frequency center-valley attractors, a `Series` cone automatically distills the plant's personal SFT template, hedging, and default-chute fingerprint.
 - **Differential refraction (`NLL_parallel - NLL_series`):**

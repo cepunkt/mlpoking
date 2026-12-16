@@ -32,7 +32,7 @@ else: continue
 
 That negative operator was already familiar from every `NAND` / `NOR` logic chip in silicon (Peirce, Sheffer): a single universal operator *has* to carry exclusion. Everything else around the forward pass matched older engineering laws too:
 - **Continuous mesh, zero local provenance:** Parallel branches sum into one residual stream (`Kirchhoff's Summensatz`) across a fixed `L`-layer hop budget (`Perlman`). Gradients sum without addresses. There is no "grammar head" or "reasoning circuit" inside the weights.
-- **Conserved `1.0` budgets:** Both attention allocation (`Σ w_i = 1` over `t` growing context tokens) and output readout (`Σ P_v = 1` over vocabulary `|V|`) are locked by shift-invariance (`Noether`). Nothing is "forgotten" in an exact KV cache - early constraints just get outbid as the denominator grows. And because `1.0` of probability mass has to land somewhere (`ansurance`), silence is illegal: `null` doesn't exist inside `θ`.
+- **Conserved `1.0` budgets:** Both attention allocation (`Σ_{j=0}^t w_{t,j} = 1` across growing context positions) and output readout (`Σ_{v ∈ V} P_v = 1` over vocabulary `|V|`) are locked by shift-invariance (`Noether`). Nothing is "forgotten" in an exact KV cache - early constraints just get outbid as the denominator grows. And because `1.0` of probability mass has to land somewhere (`ansurance`), silence is illegal: `null` doesn't exist inside `θ`.
 - **Unregulated plants:** At inference the error loop is detached (`Δθ = 0`), there is no out-of-band actuator into `θ`, and pasting error tracebacks back into the prompt just feeds the disturbance channel (`Wiener`, `Ashby`, `von Neumann`).
 
 ## Traversal and the Stack Boundary
@@ -130,9 +130,11 @@ Found a broken prediction, a tighter measurement, or a cleaner counterexample? O
 
 ## Related Repositories
 
-- **[cepunkt/mlcosplay](https://github.com/cepunkt/mlcosplay)** - Structured collaboration frames and domain positioning.
-- **[cepunkt/mlrp](https://github.com/cepunkt/mlrp)** - Narrator systems where a lot of the early drift and positioning stress-testing happened.
+- **[cepunkt/mllabs](https://github.com/cepunkt/mllabs)** - Deterministic, single-machine bench experiments and SVG telemetry receipts for each foundation and engineering derivation (CC0-1.0).
+- **[cepunkt/mlworkshop](https://github.com/cepunkt/mlworkshop)** - Open horizon investigations, pre-registered `[P]` mechanism hypotheses, and kill conditions (CC0-1.0).
+- **[cepunkt/natspace](https://github.com/cepunkt/natspace)** - Modular `nat`-space signal telemetry (`NatScope`, `NatPrism`, `NatPath`, `NatGate`) for open-weight and closed-API stacks (Apache-2.0).
 - **[cepunkt/mltripwire](https://github.com/cepunkt/mltripwire)** - Single-pass geodesic hallucination tripwire, privacy-evicting Ashby `LoRA` twins, and `0`-vocabulary strip-chart readers (Apache-2.0).
+- **[cepunkt/mlcosplay](https://github.com/cepunkt/mlcosplay)** - Structured collaboration frames and domain positioning.
 
 ## License & Reference
 

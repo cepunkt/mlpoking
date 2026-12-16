@@ -28,7 +28,7 @@ Collapsing telemetry prematurely into a single binary noun (*"hallucinated" vs. 
 
 | Physical Traversal State | Plant vs. Low-Pass Cone (`NLL`) | Internal Trajectory (`Vertical` & `Horizontal`) | Multi-Range Path Array (`Short / Med / Full`) |
 | --- | --- | --- | --- |
-| **1. `Common Corridor`** *(high-`k` shared fact/rule)* | Both plant and `Parallel` cone low (`Δ nats ≈ 0`, `Parallel - Series < 0`) | Cleanclimb + sharp content key lock | All ranges quiet |
+| **1. `Common Corridor`** *(high-`k` shared fact/rule)* | Both plant and `Parallel` cone low (`Δ nats ≈ 0`, `Parallel - Series < 0`) | Clean climb + sharp content key lock | All ranges quiet |
 | **2. `Worked Composition`** *(multi-step constraint traversal)* | Stepwise inside valid domain cones (`Parallel - Series < 0`) | **Sustained mid-layer climb** + tight horizontal key lock onto prior steps | **Resolved bridge wakes** (`Causal / Short` fork tension cleared by `Medium / Full`) |
 | **3. `Singleton Chute`** *(verbatim low-`k` memorization)* | **`NLL_plant → 0` while `NLL_cone ≫ 0`** (`Δ nats ≪ 0` overhang; cone evicted item) | Early-block `H → 0` chute lock, minimal multi-hop work | Flat zero-ripple rail (`0` compositional fork-and-recovery work) |
 | **4. `Ungrounded Bluff`** *(post-training / default chute)* | **`Parallel - Series ≫ 0`** (breaks domain cone, hugs plant `Series` chute) | Deficient mid-climb (`Coast`) or un-gated late `Panic` + diffuse `H(w_l)` | **`Medium ≈ Full ≈ High`** localized at claim span |

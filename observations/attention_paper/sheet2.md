@@ -53,7 +53,7 @@ Every parameter update sums contributions from every fired surprise across the b
 
 ## 4. Why Dot Products Divide by `√d_k`
 
-If query and key coordinates have zero mean and unit variance, their dot product `Q_i · K_j = Σ_{m=1}^{d_k} q_m k_m` has variance `d_k`. At large `d_k`, unscaled dot products grow large in magnitude, driving `softmax(scores)` into hard one-hot saturation (`w ≈ 1.0` on one token, `0.0` elsewhere) where the softmax Jacobian vanishes (`∂w/∂s ≈ w(1 - w) → 0`), starving `GAA` of backward signal. Dividing by `√d_k` restores unit score variance so backward gradients flow.
+If query and key coordinates have zero mean and unit variance, their dot product `Q_i · K_j = Σ_{m=0}^{d_k-1} q_m k_m` has variance `d_k`. At large `d_k`, unscaled dot products grow large in magnitude, driving `softmax(scores)` into hard one-hot saturation (`w ≈ 1.0` on one token, `0.0` elsewhere) where the softmax Jacobian vanishes (`∂w/∂s ≈ w(1 - w) → 0`), starving `GAA` of backward signal. Dividing by `√d_k` restores unit score variance so backward gradients flow.
 
 ---
 
