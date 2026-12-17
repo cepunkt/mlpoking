@@ -6,9 +6,11 @@ authors:
   - family-names: Cerny
     given-names: Andreas
     alias: cepunkt
+    email: "cepunkt@siglost.at"
     orcid: "https://orcid.org/0009-0003-2889-7200"
 doi: 10.5281/zenodo.24729502
 repository-code: "https://github.com/cepunkt/mlpoking"
+repository-artifact: "https://git.siglost.at/cepunkt/mlpoking"
 url: "https://github.com/cepunkt/mlpoking"
 license: CC0-1.0
 version: "1.2.0"

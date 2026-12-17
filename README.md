@@ -154,4 +154,6 @@ CC0 1.0 Universal - Public domain. Take it, test it, break it, build on it. No a
 
 ---
 
+Mirrors: [`git.siglost.at/cepunkt/mlpoking`](https://git.siglost.at/cepunkt/mlpoking) · [`cgit.siglost.at/mlpoking.git`](https://cgit.siglost.at/mlpoking.git) · Contact: [`cepunkt@siglost.at`](mailto:cepunkt@siglost.at)
+
 *Ex hominibus, per machinam.*
